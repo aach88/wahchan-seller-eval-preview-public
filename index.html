@@ -738,9 +738,9 @@ body .wc-stars::before{content:"\2605\2605\2605\2605\2605";font-size:15px}
 
         <div class="wrapper clearfix">
             <article class="full-100 main clearfix content">
-<!-- wahchan.ca seller home-evaluation flow (DRAFT, not live). Address first, then contact details, then property questions.
+<!-- wahchan.ca seller home-evaluation flow (DRAFT, not live). Address first, then contact details, then property questions. One submission to AgentLocator's own lead handler (the one the site Contact form uses); tag "seller home evaluation" (see NOTES.md).
      Paste in CKEditor Source mode in the /sellers/ content region, replacing the old "Quick Home Market Evaluation" postal-code block.
-     Do not publish until Wah says go AND the lead endpoint (data-endpoint) is live and allows https://www.wahchan.ca (see NOTES.md).
+     Do not publish until Wah says go AND the tag step in NOTES.md is agreed.
      ASCII and HTML entities only. No [Widget(...)] tags are used or touched. -->
 <style>
 body .wc-eval{--ev-ink:#0f1e2e;--ev-char:#2a2f36;--ev-muted:#6b7178;--ev-paper:#f7f4ee;--ev-line:#e2dacd;--ev-gold:#a8865a;--ev-gold2:#8c6d45;--ev-err:#9b2c1d;--ev-serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--ev-sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;width:100vw;margin:0 0 56px calc(50% - 50vw);background:var(--ev-paper);color:var(--ev-char);font-family:var(--ev-sans);box-sizing:border-box;text-align:left;position:relative}
@@ -807,7 +807,7 @@ body .wc-eval .ev-actions a.ev-primary{background:var(--ev-gold);color:#fff!impo
 }
 @media (prefers-reduced-motion:reduce){body .wc-eval *{transition:none!important}}
 </style>
-<section class="wc-eval" id="wc-eval" aria-labelledby="wc-eval-title" data-mode="preview" data-endpoint="" data-autocomplete="photon" data-maps-key="">
+<section class="wc-eval" id="wc-eval" aria-labelledby="wc-eval-title" data-mode="preview" data-endpoint="/index.asp?PageAction=Ajax&amp;AjaxCMD=UseContactForm" data-autocomplete="photon" data-maps-key="">
   <div class="ev-band">
     <p class="ev-kicker">For sellers</p>
     <h1 class="ev-title" id="wc-eval-title">What's your home worth?</h1>
@@ -844,7 +844,7 @@ body .wc-eval .ev-actions a.ev-primary{background:var(--ev-gold);color:#fff!impo
       </div>
       <div class="ev-hp" aria-hidden="true"><label>Company website<input type="text" id="ev-hp" name="company_website" tabindex="-1" autocomplete="off"></label></div>
       <button class="ev-btn" type="submit" id="ev-b1">Continue</button>
-      <p class="ev-fine">Continuing saves the address only. Next you will add a way to reach you.</p>
+      <p class="ev-fine">Nothing is sent yet. Next you will add a way to reach you.</p>
     </form>
 
     <form id="ev-f2" novalidate hidden>
@@ -867,12 +867,12 @@ body .wc-eval .ev-actions a.ev-primary{background:var(--ev-gold);color:#fff!impo
 
     <form id="ev-f3" novalidate hidden>
       <h3 class="ev-h" tabindex="-1">A little about the home</h3>
-      <p class="ev-sub">Your request is in. These questions are optional, and they help Wah choose the right comparable sales.</p>
+      <p class="ev-sub">Last step. These questions are optional, and they help Wah choose the right comparable sales. Your request is sent when you press the button below or close this page.</p>
       <p class="ev-addr"><span id="ev-addr3"></span></p>
       <div id="ev-groups"></div>
       <fieldset class="ev-set"><legend class="ev-legend">Recent upgrades <span class="ev-opt">(optional)</span></legend><div class="ev-chips" id="ev-upg"></div><div class="ev-err" id="ev-upg-err"></div></fieldset>
-      <button class="ev-btn" type="submit" id="ev-b3">Send these details</button>
-      <p class="ev-fine"><button type="button" class="ev-link" id="ev-skip">Skip these questions</button></p>
+      <button class="ev-btn" type="submit" id="ev-b3">Send my request</button>
+      <p class="ev-fine"><button type="button" class="ev-link" id="ev-skip">Skip the questions and send my request</button></p>
       <p class="ev-fine">A market opinion for discussion. Not an appraisal and not an instant estimate.</p>
     </form>
 
@@ -896,7 +896,7 @@ body .wc-eval .ev-actions a.ev-primary{background:var(--ev-gold);color:#fff!impo
   var root = document.getElementById('wc-eval');
   if (!root) { return; }
   var MODE = root.getAttribute('data-mode') || 'live';
-  var ENDPOINT = (root.getAttribute('data-endpoint') || '').replace(/\/+$/, '');
+  var ENDPOINT = root.getAttribute('data-endpoint') || '';
   var AC = root.getAttribute('data-autocomplete') || 'off';
   var MAPSKEY = root.getAttribute('data-maps-key') || '';
   var CITIES = ['Vancouver','Burnaby','Coquitlam','Richmond','Surrey','New Westminster','North Vancouver','West Vancouver','Port Moody','Port Coquitlam','Langley','Delta','White Rock','Maple Ridge','Pitt Meadows'];
@@ -920,7 +920,7 @@ body .wc-eval .ev-actions a.ev-primary{background:var(--ev-gold);color:#fff!impo
   for (i = 0; i < CITIES.length; i++) { var o = document.createElement('option'); o.value = CITIES[i]; o.textContent = CITIES[i]; citySel.appendChild(o); }
   $('ev-consent-text').textContent = CONSENT;
   if (MODE === 'preview') {
-    $('ev-preview-note').innerHTML = '<p class="ev-preview"><strong>PREVIEW ONLY.</strong> Nothing you type here is sent or saved, and no lead is created. On the live page the details go to Wah\'s seller lead system, tagged as coming from wahchan.ca.</p>';
+    $('ev-preview-note').innerHTML = '<p class="ev-preview"><strong>PREVIEW ONLY.</strong> Nothing you type here is sent or saved, and no lead is created. On the live page the request goes into Wah\'s AgentLocator CRM and is tagged "seller home evaluation".</p>';
   }
   function chipGroup(host, key, options, multi) {
     var wrap = document.createElement('fieldset'); wrap.className = 'ev-set';
@@ -982,88 +982,74 @@ body .wc-eval .ev-actions a.ev-primary{background:var(--ev-gold);color:#fff!impo
   }
   function busy(btn, on, label) { state.busy = on; btn.disabled = on; if (label) { btn.textContent = label; } }
   function digits(s) { return (s || '').replace(/\D/g, ''); }
-  function uuid() {
-    if (window.crypto && crypto.randomUUID) { return crypto.randomUUID(); }
-    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function (c) { var r = Math.random() * 16 | 0; return (c === 'x' ? r : (r & 3 | 8)).toString(16); });
-  }
-  function track() {
-    return { utm_source: 'wahchan.ca', utm_medium: 'referral', utm_campaign: 'seller-page', referrer: window.location.href };
-  }
-  function merge(a, b) { var k; for (k in b) { if (Object.prototype.hasOwnProperty.call(b, k)) { a[k] = b[k]; } } return a; }
 
-  /* ---------- lead API (VLA endpoints /api/leads/partial and /api/leads/complete) ---------- */
-  function post(path, body) {
+  /* ---------- AgentLocator native lead post (same endpoint the site's own Contact form uses) ---------- */
+  function clean(s) { return String(s || '').replace(/^\s+|\s+$/g, ''); }
+  function addrFull() {
+    var p = state.place || {}, u = clean($('ev-unit').value), s = clean($('ev-street').value);
+    return (u ? 'Unit ' + u + ', ' : '') + s + ', ' + citySel.value + ', BC' + (p.postalCode ? ' ' + p.postalCode : '');
+  }
+  function buildNotes() {
+    var ch = state.choices, L = [];
+    L.push('SELLER HOME EVALUATION (wahchan.ca /sellers/ form)');
+    L.push('Tag: seller home evaluation');
+    L.push('Property: ' + addrFull());
+    if (ch.propertyType) { L.push('Property type: ' + ch.propertyType); }
+    if (ch.bedrooms) { L.push('Bedrooms: ' + ch.bedrooms); }
+    if (ch.bathrooms) { L.push('Bathrooms: ' + ch.bathrooms); }
+    if (ch.approxSqft) { L.push('Approximate size (sq ft): ' + ch.approxSqft); }
+    if (ch.sellTimeline) { L.push('When might they sell: ' + ch.sellTimeline); }
+    if (state.upgrades.length) { L.push('Recent upgrades: ' + state.upgrades.join(', ')); }
+    L.push('Consent (CASL): box checked ' + state.consentAt + ' on ' + window.location.href);
+    L.push('Consent wording: ' + CONSENT);
+    return L.join('\n').replace(/\u2013/g, '-');
+  }
+  function leadFields() {
+    var c = state.contact;
+    return { Email: c.em, firstName: c.fn, lastName: c.ln, phoneNumber: c.ph, Notes: buildNotes(), registerMe: 0 };
+  }
+  function toForm(o) {
+    var parts = [], k;
+    for (k in o) { if (Object.prototype.hasOwnProperty.call(o, k)) { parts.push(encodeURIComponent(k) + '=' + encodeURIComponent(o[k])); } }
+    return parts.join('&');
+  }
+  function sendLead() {
+    var fields = leadFields();
     if (MODE === 'preview') {
       return new Promise(function (resolve) {
         window.setTimeout(function () {
-          window.__evPreviewLog = (window.__evPreviewLog || []); window.__evPreviewLog.push({ path: path, body: body });
-          if (path.indexOf('partial') > -1) { resolve({ ok: true, status: 201, json: { ok: true, lead: { id: body.id || uuid() } } }); }
-          else { resolve({ ok: true, status: 200, json: { ok: true } }); }
+          window.__evPreviewLog = (window.__evPreviewLog || []); window.__evPreviewLog.push({ via: 'fetch', url: ENDPOINT, fields: fields });
+          resolve({ ok: true });
         }, 450);
       });
     }
-    return fetch(ENDPOINT + path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
-      .then(function (r) { return r.json().catch(function () { return null; }).then(function (j) { return { ok: r.ok && j && j.ok, status: r.status, json: j }; }); });
+    return fetch(ENDPOINT, { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8', 'X-Requested-With': 'XMLHttpRequest' }, body: toForm(fields) })
+      .then(function (r) { return { ok: r.ok }; });
   }
-
-  /* ---------- step 1: address ---------- */
-  $('ev-f1').addEventListener('submit', function (e) {
-    e.preventDefault();
-    if (state.busy) { return; }
-    clearErrors();
-    var street = $('ev-street').value.replace(/^\s+|\s+$/g, '');
-    if (street.length < 5) { fieldErr('ev-street', 'ev-street-err', 'Enter the street address.'); return; }
-    var p = state.place || {};
-    var body = merge({
-      id: state.id, streetAddress: p.streetAddress || street, unit: $('ev-unit').value, city: citySel.value,
-      postalCode: p.postalCode || null, placeId: p.placeId || null, lat: typeof p.lat === 'number' ? p.lat : null, lng: typeof p.lng === 'number' ? p.lng : null,
-      formattedAddress: p.formattedAddress || null, landingPath: window.location.pathname, detectedCity: citySel.value, company_website: $('ev-hp').value
-    }, track());
-    busy($('ev-b1'), true, 'Saving the address...');
-    post('/api/leads/partial', body).then(function (res) {
-      if (!res.ok) {
-        var f = (res.json && res.json.fields) || {};
-        if (f.streetAddress) { fieldErr('ev-street', 'ev-street-err', f.streetAddress); }
-        if (f.unit) { fieldErr('ev-unit', 'ev-unit-err', f.unit); }
-        alertMsg((res.json && res.json.error) || 'We could not save the address. Please try again, or call 778.770.5302.');
-        return;
-      }
-      state.id = res.json.lead.id;
-      $('ev-addr2').textContent = addrText();
-      show(2);
-    }).catch(function () {
-      alertMsg('We could not reach the server. Check your connection and try again, or call 778.770.5302.');
-    }).then(function () { busy($('ev-b1'), false, 'Continue'); });
+  /* If the visitor consented on step 2 and then closes the page before finishing step 3, send the request once anyway. */
+  window.addEventListener('pagehide', function () {
+    if (!state.armed || state.sent || $('ev-hp').value) { return; }
+    state.sent = true;
+    var fields = leadFields();
+    if (MODE === 'preview') { window.__evPreviewLog = (window.__evPreviewLog || []); window.__evPreviewLog.push({ via: 'beacon', url: ENDPOINT, fields: fields }); return; }
+    if (navigator.sendBeacon) { navigator.sendBeacon(ENDPOINT, new Blob([toForm(fields)], { type: 'application/x-www-form-urlencoded; charset=UTF-8' })); }
   });
 
-  /* ---------- step 2: contact (saves the lead) ---------- */
+  /* ---------- step 1: address (nothing is sent) ---------- */
+  $('ev-f1').addEventListener('submit', function (e) {
+    e.preventDefault();
+    clearErrors();
+    if (clean($('ev-street').value).length < 5) { fieldErr('ev-street', 'ev-street-err', 'Enter the street address.'); return; }
+    $('ev-addr2').textContent = addrText();
+    show(2);
+  });
+
+  /* ---------- step 2: contact details and consent (nothing is sent yet) ---------- */
   $('ev-edit').onclick = function () { clearErrors(); show(1); $('ev-street').focus(); };
-  function completeBody(c) {
-    var b = merge({
-      id: state.id, firstName: c.fn, lastName: c.ln, email: c.em, phone: c.ph,
-      propertyType: state.choices.propertyType || '', bedrooms: state.choices.bedrooms || '', bathrooms: state.choices.bathrooms || '',
-      approxSqft: state.choices.approxSqft || '', sellTimeline: state.choices.sellTimeline || '', recentUpgrades: state.upgrades.join(', '),
-      caslConsent: true, caslConsentText: CONSENT, pageUrl: window.location.href, company_website: $('ev-hp').value
-    }, track());
-    return b;
-  }
-  function handleComplete(res, btn, label, onOk) {
-    if (!res.ok) {
-      var f = (res.json && res.json.fields) || {};
-      var map = { firstName: ['ev-fn', 'ev-fn-err'], lastName: ['ev-ln', 'ev-ln-err'], email: ['ev-em', 'ev-em-err'], phone: ['ev-ph', 'ev-ph-err'], caslConsent: ['ev-consent', 'ev-consent-err'] };
-      Object.keys(f).forEach(function (k) { if (map[k]) { fieldErr(map[k][0], map[k][1], f[k]); } });
-      if (f.recentUpgrades) { $('ev-upg-err').textContent = f.recentUpgrades; }
-      alertMsg((res.json && res.json.error) || 'We could not save your details. Please try again, or call 778.770.5302.');
-      if (res.status === 404) { show(1); }
-      return;
-    }
-    onOk();
-  }
   $('ev-f2').addEventListener('submit', function (e) {
     e.preventDefault();
-    if (state.busy) { return; }
     clearErrors();
-    var c = { fn: $('ev-fn').value.replace(/^\s+|\s+$/g, ''), ln: $('ev-ln').value.replace(/^\s+|\s+$/g, ''), em: $('ev-em').value.replace(/^\s+|\s+$/g, ''), ph: $('ev-ph').value };
+    var c = { fn: clean($('ev-fn').value), ln: clean($('ev-ln').value), em: clean($('ev-em').value), ph: clean($('ev-ph').value) };
     var bad = false;
     if (!c.fn) { fieldErr('ev-fn', 'ev-fn-err', 'Enter a first name.'); bad = true; }
     if (!c.ln) { fieldErr('ev-ln', 'ev-ln-err', 'Enter a last name.'); bad = true; }
@@ -1073,28 +1059,28 @@ body .wc-eval .ev-actions a.ev-primary{background:var(--ev-gold);color:#fff!impo
     if (!$('ev-consent').checked) { $('ev-consent-err').textContent = 'Check the box to give express consent. It is not pre-selected.'; bad = true; }
     if (bad) { return; }
     state.contact = c;
-    busy($('ev-b2'), true, 'Sending...');
-    post('/api/leads/complete', completeBody(c)).then(function (res) {
-      handleComplete(res, $('ev-b2'), 'Continue', function () { $('ev-addr3').textContent = addrText(); show(3); });
-    }).catch(function () {
-      alertMsg('We could not reach the server. Check your connection and try again, or call 778.770.5302.');
-    }).then(function () { busy($('ev-b2'), false, 'Continue'); });
+    state.consentAt = new Date().toISOString();
+    state.armed = true;
+    $('ev-addr3').textContent = addrText();
+    show(3);
   });
 
-  /* ---------- step 3: property questions (updates the same lead) ---------- */
+  /* ---------- step 3: property questions, then the one and only send ---------- */
   function finish() { $('ev-addr4').textContent = addrText(); show(4); }
-  $('ev-skip').onclick = function () { finish(); };
-  $('ev-f3').addEventListener('submit', function (e) {
-    e.preventDefault();
+  function submitLead(btn, label) {
     if (state.busy) { return; }
     clearErrors();
-    busy($('ev-b3'), true, 'Sending...');
-    post('/api/leads/complete', completeBody(state.contact)).then(function (res) {
-      handleComplete(res, $('ev-b3'), 'Send these details', finish);
+    if (clean($('ev-hp').value)) { state.sent = true; finish(); return; }
+    busy(btn, true, 'Sending...');
+    sendLead().then(function (res) {
+      if (!res.ok) { alertMsg('We could not send your request. Please try again, or call 778.770.5302.'); return; }
+      state.sent = true; finish();
     }).catch(function () {
-      alertMsg('We could not reach the server. Your request is already saved. You can skip these questions, or call 778.770.5302.');
-    }).then(function () { busy($('ev-b3'), false, 'Send these details'); });
-  });
+      alertMsg('We could not reach the server. Check your connection and try again, or call 778.770.5302.');
+    }).then(function () { busy(btn, false, label); });
+  }
+  $('ev-skip').onclick = function () { submitLead($('ev-b3'), 'Send my request'); };
+  $('ev-f3').addEventListener('submit', function (e) { e.preventDefault(); submitLead($('ev-b3'), 'Send my request'); });
 
   /* ---------- address autocomplete ---------- */
   function normalizeCity(v) {
