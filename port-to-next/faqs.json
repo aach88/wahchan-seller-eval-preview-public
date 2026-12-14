@@ -1,0 +1,362 @@
+{
+  "generated": "2026-12-14",
+  "note": "Final FAQ sets for wahchan.ca (approved by Wah Chan 2026-12-14). question and answer_text are plain text; answer_html keeps links. Use answer_text for FAQPage JSON-LD.",
+  "sets": [
+    {
+      "id": "home",
+      "page_url": "/",
+      "placement": "Home page, after the Featured Communities section (before the closing call-to-action band)",
+      "heading": "Frequently asked questions",
+      "kicker": "Common questions",
+      "subheading": "Straight answers on buying, selling and managing homes in Vancouver and Burnaby.",
+      "source_html": "/workspace/wahchan-ca-audit/faq/faq-home.html",
+      "items": [
+        {
+          "question": "Who is Wah Chan, and how can he help me?",
+          "answer_text": "Wah Chan: Personal Real Estate Corporation is a full-time licensed Realtor and an active property manager with Skyline West Realty in Vancouver, with over a decade as a Realtor. A former engineer from the private energy sector, he helps buyers and sellers look closely at the numbers, the building and the neighbourhood before they decide. He speaks English and Cantonese, and he offers a consultation and face-to-face meetings to get to know each client.",
+          "answer_html": "<p>Wah Chan: Personal Real Estate Corporation is a full-time licensed Realtor and an active property manager with Skyline West Realty in Vancouver, with over a decade as a Realtor. A former engineer from the private energy sector, he helps buyers and sellers look closely at the numbers, the building and the neighbourhood before they decide. He speaks English and Cantonese, and he offers a consultation and face-to-face meetings to get to know each client.</p>"
+        },
+        {
+          "question": "What does a former engineer's approach to real estate mean?",
+          "answer_text": "Wah Chan is a former engineer from the private energy sector. That training shows in how he works today: define the problem, gather the facts, weigh the options, then act with confidence. For clients, that means reviewing pricing, comparable sales, carrying costs, strata documents and neighbourhood details before they commit, with a clear explanation of the trade-offs at every step.",
+          "answer_html": "<p>Wah Chan is a former engineer from the private energy sector. That training shows in how he works today: define the problem, gather the facts, weigh the options, then act with confidence. For clients, that means reviewing pricing, comparable sales, carrying costs, strata documents and neighbourhood details before they commit, with a clear explanation of the trade-offs at every step.</p>"
+        },
+        {
+          "question": "How does Wah Chan help sellers in Vancouver and Burnaby?",
+          "answer_text": "Wah prepares a clear plan for each property and keeps the sale organized, from getting the home ready to negotiating and closing. He reviews pricing and comparable sales so sellers understand the reasoning behind the plan. Seller resources are on the Sellers page, which includes a request for a home evaluation.",
+          "answer_html": "<p>Wah prepares a clear plan for each property and keeps the sale organized, from getting the home ready to negotiating and closing. He reviews pricing and comparable sales so sellers understand the reasoning behind the plan. Seller resources are on the <a href=\"/sellers/\">Sellers page</a>, which includes a request for a home evaluation.</p>"
+        },
+        {
+          "question": "How does Wah Chan help home buyers?",
+          "answer_text": "Whether a buyer is looking at a first condo or a family home, Wah helps compare neighbourhoods, buildings and the details in the documents, then walks the process through to completion. For strata condos and townhomes, that includes a close read of documents such as the Form B Information Certificate, strata minutes and the depreciation report, so there are fewer surprises. Buyers can start with the Buyers page.",
+          "answer_html": "<p>Whether a buyer is looking at a first condo or a family home, Wah helps compare neighbourhoods, buildings and the details in the documents, then walks the process through to completion. For strata condos and townhomes, that includes a close read of documents such as the Form B Information Certificate, strata minutes and the depreciation report, so there are fewer surprises. Buyers can start with the <a href=\"/buyers/\">Buyers page</a>.</p>"
+        },
+        {
+          "question": "What costs should I budget for when buying a home in BC?",
+          "answer_text": "Besides the purchase price, buyers in BC generally pay property transfer tax, unless an exemption applies. The general rate is 1% on the first $200,000 of fair market value, 2% on the portion from $200,000 to $2,000,000, and 3% above $2,000,000. Legal fees, a home inspection and, for strata homes, monthly strata fees are other common costs. Confirm current rules with your lawyer, notary or lender.",
+          "answer_html": "<p>Besides the purchase price, buyers in BC generally pay property transfer tax, unless an exemption applies. The general rate is 1% on the first $200,000 of fair market value, 2% on the portion from $200,000 to $2,000,000, and 3% above $2,000,000. Legal fees, a home inspection and, for strata homes, monthly strata fees are other common costs. Confirm current rules with your lawyer, notary or lender.</p>"
+        },
+        {
+          "question": "Does Wah Chan offer property management for rental owners?",
+          "answer_text": "Yes. Wah is an active property manager as well as a Realtor, and his property management brand is Vancity Property Management. It provides full-service property management for Metro Vancouver landlords, including tenant screening, rent collection, monthly owner statements, annual inspections and lease renewals. Owners and tenants can use a 24/7 online portal for maintenance requests and questions, with a response at the earliest possible time. Learn more at Vancity Property Management.",
+          "answer_html": "<p>Yes. Wah is an active property manager as well as a Realtor, and his property management brand is Vancity Property Management. It provides full-service property management for Metro Vancouver landlords, including tenant screening, rent collection, monthly owner statements, annual inspections and lease renewals. Owners and tenants can use a 24/7 online portal for maintenance requests and questions, with a response at the earliest possible time. Learn more at <a href=\"https://www.vancitypropertymanagement.com/\" rel=\"noopener\" target=\"_blank\">Vancity Property Management</a>.</p>"
+        },
+        {
+          "question": "Which areas does Wah Chan serve?",
+          "answer_text": "Wah's main focus is Vancouver and Burnaby, and he works with buyers and sellers in all cities across Metro Vancouver. His website has community pages for East Vancouver, North Vancouver, West Vancouver and Langley, plus an online MLS listings search with a map. The Burnaby guide covers neighbourhoods such as Metrotown, Brentwood, Burnaby Heights, Capitol Hill, Edmonds, Lougheed, Burnaby Lake and Deer Lake, and SFU and Burnaby Mountain.",
+          "answer_html": "<p>Wah's main focus is Vancouver and Burnaby, and he works with buyers and sellers in all cities across Metro Vancouver. His website has community pages for <a href=\"/communities/East-Vancouver/\">East Vancouver</a>, <a href=\"/communities/North-Vancouver/\">North Vancouver</a>, <a href=\"/communities/west-vancouver/\">West Vancouver</a> and <a href=\"/communities/Langley/\">Langley</a>, plus an online MLS listings search with a map. The <a href=\"/communities/Burnaby/\">Burnaby guide</a> covers neighbourhoods such as Metrotown, Brentwood, Burnaby Heights, Capitol Hill, Edmonds, Lougheed, Burnaby Lake and Deer Lake, and SFU and Burnaby Mountain.</p>"
+        },
+        {
+          "question": "How can I contact Wah Chan?",
+          "answer_text": "Call Wah directly at 778.770.5302 or email Inquire@WahChan.ca, use the contact form on the Contact Me page, or book through the Calendly button on this website. He offers a consultation and face-to-face meetings so you can get to know each other, and he speaks English and Cantonese. His office is at Skyline West Realty, 1269 Nanaimo Street, Vancouver, BC V5L 4T5. Clients have left 40+ five-star Google reviews, which you can read on Google.",
+          "answer_html": "<p>Call Wah directly at 778.770.5302 or email Inquire@WahChan.ca, use the contact form on the <a href=\"/contact/\">Contact Me page</a>, or book through the Calendly button on this website. He offers a consultation and face-to-face meetings so you can get to know each other, and he speaks English and Cantonese. His office is at Skyline West Realty, 1269 Nanaimo Street, Vancouver, BC V5L 4T5. Clients have left 40+ five-star Google reviews, which you can <a href=\"https://share.google/nM7nAe4JkNtSXZyEI\" rel=\"noopener\" target=\"_blank\">read on Google</a>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "burnaby",
+      "page_url": "/communities/Burnaby/",
+      "placement": "Bottom of the page, below the listings",
+      "heading": "Frequently asked questions about Burnaby",
+      "kicker": "Burnaby questions",
+      "subheading": "Neighbourhoods, transit, home types and the documents to review before buying in Burnaby.",
+      "source_html": "/workspace/wahchan-ca-audit/faq/faq-burnaby.html",
+      "items": [
+        {
+          "question": "What are the main neighbourhoods in Burnaby?",
+          "answer_text": "Think of Burnaby as four buzzing town centres: Metrotown, Brentwood, Edmonds and Lougheed. Metrotown is Burnaby's downtown and regional city centre, all towers and SkyTrain, and Brentwood has grown up around the Millennium Line, close to BCIT. Then there's Burnaby Heights along Hastings Street, leafy Capitol Hill, the trails around Burnaby Lake and Deer Lake, and SFU up on Burnaby Mountain. Each has its own personality.",
+          "answer_html": "<p>Think of Burnaby as four buzzing town centres: Metrotown, Brentwood, Edmonds and Lougheed. Metrotown is Burnaby's downtown and regional city centre, all towers and SkyTrain, and Brentwood has grown up around the Millennium Line, close to BCIT. Then there's Burnaby Heights along Hastings Street, leafy Capitol Hill, the trails around Burnaby Lake and Deer Lake, and SFU up on Burnaby Mountain. Each has its own personality.</p>"
+        },
+        {
+          "question": "What types of homes are there in Burnaby?",
+          "answer_text": "A bit of everything: condos, townhomes and detached homes. The town centres are mostly apartments and towers, with townhomes tucked in nearby. Head to the Heights, Capitol Hill or the lake neighbourhoods and you'll find more detached and lower-rise homes. Wah Chan: Personal Real Estate Corporation, at Skyline West Realty, compares buildings, strata documents and neighbourhood fit with a former engineer's eye for data and due diligence.",
+          "answer_html": "<p>A bit of everything: condos, townhomes and detached homes. The town centres are mostly apartments and towers, with townhomes tucked in nearby. Head to the Heights, Capitol Hill or the lake neighbourhoods and you'll find more detached and lower-rise homes. Wah Chan: Personal Real Estate Corporation, at Skyline West Realty, compares buildings, strata documents and neighbourhood fit with a former engineer's eye for data and due diligence.</p>"
+        },
+        {
+          "question": "How does SkyTrain serve Burnaby?",
+          "answer_text": "Two lines, easy. The Expo Line covers south and southeast Burnaby, including Metrotown and Edmonds. The Millennium Line handles the north, including Brentwood and Lougheed. Buses fill in the gaps, including routes up Burnaby Mountain and along Hastings Street. One heads-up: there's no SkyTrain on Burnaby Mountain itself, so most people up there hop the bus down to the Millennium Line.",
+          "answer_html": "<p>Two lines, easy. The Expo Line covers south and southeast Burnaby, including Metrotown and Edmonds. The Millennium Line handles the north, including Brentwood and Lougheed. Buses fill in the gaps, including routes up Burnaby Mountain and along Hastings Street. One heads-up: there's no SkyTrain on Burnaby Mountain itself, so most people up there hop the bus down to the Millennium Line.</p>"
+        },
+        {
+          "question": "Who does Burnaby suit?",
+          "answer_text": "Pretty much everyone with a plan. Burnaby sits between Vancouver and the Tri-Cities, so commuters get a SkyTrain ride into Vancouver. Families eye townhomes or detached homes near parks and schools, and investors look at condos close to transit, BCIT or SFU. Public schools serve every neighbourhood, but catchments change, so double-check current boundaries before you buy. Want to see which areas match your wish list? Let's map it out together.",
+          "answer_html": "<p>Pretty much everyone with a plan. Burnaby sits between Vancouver and the Tri-Cities, so commuters get a SkyTrain ride into Vancouver. Families eye townhomes or detached homes near parks and schools, and investors look at condos close to transit, BCIT or SFU. Public schools serve every neighbourhood, but catchments change, so double-check current boundaries before you buy. Want to see which areas match your wish list? Let's map it out together.</p>"
+        },
+        {
+          "question": "What documents should I review before buying a strata condo in Burnaby?",
+          "answer_text": "Here's your must-read list. Start with the Form B Information Certificate: it shows the monthly strata fees, the contingency reserve fund, approved special levies and any legal proceedings involving the strata. Then dig into the strata council and general meeting minutes, the bylaws, the budget and the depreciation report, which outlines future major repairs. It's a lot of paper, but it pays off. Wah reads strata documents closely with buyers before they commit.",
+          "answer_html": "<p>Here's your must-read list. Start with the Form B Information Certificate: it shows the monthly strata fees, the contingency reserve fund, approved special levies and any legal proceedings involving the strata. Then dig into the strata council and general meeting minutes, the bylaws, the budget and the depreciation report, which outlines future major repairs. It's a lot of paper, but it pays off. Wah reads strata documents closely with buyers before they commit.</p>"
+        },
+        {
+          "question": "Does the BC speculation and vacancy tax apply to Burnaby homes?",
+          "answer_text": "Yes, Burnaby is one of the designated taxable areas for BC's speculation and vacancy tax. If you own a residential property and get a declaration letter, you need to declare every year by March 31, even if you're exempt. Owners who live in their home or rent it out often qualify for an exemption. Vancouver runs its own, separate Empty Homes Tax. This is general info only, so check the current rules with the Province or a tax professional.",
+          "answer_html": "<p>Yes, Burnaby is one of the designated taxable areas for BC's speculation and vacancy tax. If you own a residential property and get a declaration letter, you need to declare every year by March 31, even if you're exempt. Owners who live in their home or rent it out often qualify for an exemption. Vancouver runs its own, separate Empty Homes Tax. This is general info only, so check the current rules with the Province or a tax professional.</p>"
+        }
+      ]
+    },
+    {
+      "id": "east-vancouver",
+      "page_url": "/communities/East-Vancouver/",
+      "placement": "Bottom of the page, below the listings",
+      "heading": "Frequently asked questions about East Vancouver",
+      "kicker": "East Vancouver questions",
+      "subheading": "Neighbourhoods, home types, transit and who East Vancouver suits.",
+      "source_html": "/workspace/wahchan-ca-audit/faq/faq-east-vancouver.html",
+      "items": [
+        {
+          "question": "What is East Vancouver, and which neighbourhoods are in it?",
+          "answer_text": "East Van, as it's often called, is the part of the City of Vancouver east of Main Street or Ontario Street, stretching from Burrard Inlet in the north down to the Fraser River in the south, with Burnaby on its eastern edge. The neighbourhoods always counted as East Vancouver are Grandview-Woodland, Hastings-Sunrise, Kensington-Cedar Cottage, Killarney, Renfrew-Collingwood, Strathcona and Victoria-Fraserview. Seven very different vibes, one big east side.",
+          "answer_html": "<p>East Van, as it's often called, is the part of the City of Vancouver east of Main Street or Ontario Street, stretching from Burrard Inlet in the north down to the Fraser River in the south, with Burnaby on its eastern edge. The neighbourhoods always counted as East Vancouver are Grandview-Woodland, Hastings-Sunrise, Kensington-Cedar Cottage, Killarney, Renfrew-Collingwood, Strathcona and Victoria-Fraserview. Seven very different vibes, one big east side.</p>"
+        },
+        {
+          "question": "What types of homes are there in East Vancouver?",
+          "answer_text": "East Van's housing is a real mix: character houses with old-school charm, the boxy-but-beloved Vancouver Special, duplexes, laneway homes, low-rise apartments, and newer condos and townhomes. In 2024, City Council approved multiplexes with up to 6 units per lot as a new housing option in low-density neighbourhoods. Zoning rules differ by lot, so check the current zoning with the City of Vancouver before planning changes.",
+          "answer_html": "<p>East Van's housing is a real mix: character houses with old-school charm, the boxy-but-beloved Vancouver Special, duplexes, laneway homes, low-rise apartments, and newer condos and townhomes. In 2024, City Council approved multiplexes with up to 6 units per lot as a new housing option in low-density neighbourhoods. Zoning rules differ by lot, so check the current zoning with the City of Vancouver before planning changes.</p>"
+        },
+        {
+          "question": "How do you get around East Vancouver by transit?",
+          "answer_text": "Hop on the Expo Line. It rolls through East Vancouver with stations including Commercial-Broadway, Nanaimo, 29th Avenue and Joyce-Collingwood. Commercial-Broadway is the big interchange where the Expo and Millennium lines meet, and it connects to the 99 B-Line along Broadway. Buses cover the main streets too, like Commercial Drive, Kingsway, Hastings Street and Main Street. Car-light living? Very doable here.",
+          "answer_html": "<p>Hop on the Expo Line. It rolls through East Vancouver with stations including Commercial-Broadway, Nanaimo, 29th Avenue and Joyce-Collingwood. Commercial-Broadway is the big interchange where the Expo and Millennium lines meet, and it connects to the 99 B-Line along Broadway. Buses cover the main streets too, like Commercial Drive, Kingsway, Hastings Street and Main Street. Car-light living? Very doable here.</p>"
+        },
+        {
+          "question": "Who does East Vancouver suit?",
+          "answer_text": "If you love a neighbourhood with personality, East Van delivers. The Drive (Commercial Drive) in Grandview-Woodland is an eclectic high street packed with independent shops, and Strathcona sits just east of downtown. Hastings-Sunrise brings quiet streets and character homes, while Killarney and Victoria-Fraserview in the southeast often draw families. Want a local's take on which pocket fits your vibe? Wah's happy to walk it with you.",
+          "answer_html": "<p>If you love a neighbourhood with personality, East Van delivers. The Drive (Commercial Drive) in Grandview-Woodland is an eclectic high street packed with independent shops, and Strathcona sits just east of downtown. Hastings-Sunrise brings quiet streets and character homes, while Killarney and Victoria-Fraserview in the southeast often draw families. Want a local's take on which pocket fits your vibe? Wah's happy to walk it with you.</p>"
+        },
+        {
+          "question": "Can Wah Chan help me buy or sell a home in East Vancouver?",
+          "answer_text": "Absolutely. Wah Chan: Personal Real Estate Corporation, Realtor & Property Manager at Skyline West Realty, works with buyers and sellers across East Vancouver and all of Metro Vancouver, with a main focus on Vancouver and Burnaby. He's got over a decade as a Realtor and is a former engineer, so pricing, the building and the street all get a close look. He speaks English and Cantonese, and he's always up for a face-to-face chat to get to know you.",
+          "answer_html": "<p>Absolutely. Wah Chan: Personal Real Estate Corporation, Realtor &amp; Property Manager at Skyline West Realty, works with buyers and sellers across East Vancouver and all of Metro Vancouver, with a main focus on Vancouver and Burnaby. He's got over a decade as a Realtor and is a former engineer, so pricing, the building and the street all get a close look. He speaks English and Cantonese, and he's always up for a face-to-face chat to get to know you.</p>"
+        }
+      ]
+    },
+    {
+      "id": "north-vancouver",
+      "page_url": "/communities/North-Vancouver/",
+      "placement": "Bottom of the page, below the listings",
+      "heading": "Frequently asked questions about North Vancouver",
+      "kicker": "North Vancouver questions",
+      "subheading": "The City and District of North Vancouver, home types, transit and who the North Shore suits.",
+      "source_html": "/workspace/wahchan-ca-audit/faq/faq-north-vancouver.html",
+      "items": [
+        {
+          "question": "What is the difference between the City and the District of North Vancouver?",
+          "answer_text": "Plot twist: \"North Vancouver\" is two separate municipalities. The City of North Vancouver is the compact core around Lonsdale, including Lower Lonsdale and Central Lonsdale. The District of North Vancouver wraps around it, taking in areas like Lynn Valley, Edgemont, Seymour and Deep Cove. Each has its own council, zoning bylaws and property taxes, and both use a North Vancouver mailing address. Check the property tax notice or BC Assessment to see which one's yours.",
+          "answer_html": "<p>Plot twist: \"North Vancouver\" is two separate municipalities. The City of North Vancouver is the compact core around Lonsdale, including Lower Lonsdale and Central Lonsdale. The District of North Vancouver wraps around it, taking in areas like Lynn Valley, Edgemont, Seymour and Deep Cove. Each has its own council, zoning bylaws and property taxes, and both use a North Vancouver mailing address. Check the property tax notice or BC Assessment to see which one's yours.</p>"
+        },
+        {
+          "question": "What types of homes are there in North Vancouver?",
+          "answer_text": "Depends which side of the municipal line you're on. The City of North Vancouver, around Lower Lonsdale, the Shipyards and Central Lonsdale, is big on condos and apartments close to shops, restaurants and the waterfront. The District, in areas like Lynn Valley, Edgemont, Seymour and Deep Cove, leans more toward detached homes and townhomes, with forest and mountain trails nearby. Wah Chan: Personal Real Estate Corporation, at Skyline West Realty, can help you compare buildings, strata documents and neighbourhood fit.",
+          "answer_html": "<p>Depends which side of the municipal line you're on. The City of North Vancouver, around Lower Lonsdale, the Shipyards and Central Lonsdale, is big on condos and apartments close to shops, restaurants and the waterfront. The District, in areas like Lynn Valley, Edgemont, Seymour and Deep Cove, leans more toward detached homes and townhomes, with forest and mountain trails nearby. Wah Chan: Personal Real Estate Corporation, at Skyline West Realty, can help you compare buildings, strata documents and neighbourhood fit.</p>"
+        },
+        {
+          "question": "How do you get from North Vancouver to downtown Vancouver?",
+          "answer_text": "Take the boat. TransLink's SeaBus is a passenger ferry across Burrard Inlet, linking Lonsdale Quay in North Vancouver with Waterfront Station downtown. The crossing takes about 12 minutes, and it leaves every 15 minutes during the day. Prefer wheels? Buses cross the bridges too, including the R2 Marine Drive RapidBus, which runs from Park Royal in West Vancouver to Metrotown in Burnaby by way of Lonsdale Quay and Phibbs Exchange.",
+          "answer_html": "<p>Take the boat. TransLink's SeaBus is a passenger ferry across Burrard Inlet, linking Lonsdale Quay in North Vancouver with Waterfront Station downtown. The crossing takes about 12 minutes, and it leaves every 15 minutes during the day. Prefer wheels? Buses cross the bridges too, including the R2 Marine Drive RapidBus, which runs from Park Royal in West Vancouver to Metrotown in Burnaby by way of Lonsdale Quay and Phibbs Exchange.</p>"
+        },
+        {
+          "question": "Who does North Vancouver suit?",
+          "answer_text": "Ocean views one way, mountains the other. That's the North Shore pitch. Lower Lonsdale and Central Lonsdale, in the City, are great for condo lovers who want shops, restaurants, The Shipyards and the SeaBus close by. Out in the District, Lynn Valley, Edgemont and Deep Cove suit buyers after a detached home or townhome near trails and parks. Wah speaks English and Cantonese. Want to explore both? He'd love to show you around.",
+          "answer_html": "<p>Ocean views one way, mountains the other. That's the North Shore pitch. Lower Lonsdale and Central Lonsdale, in the City, are great for condo lovers who want shops, restaurants, The Shipyards and the SeaBus close by. Out in the District, Lynn Valley, Edgemont and Deep Cove suit buyers after a detached home or townhome near trails and parks. Wah speaks English and Cantonese. Want to explore both? He'd love to show you around.</p>"
+        }
+      ]
+    },
+    {
+      "id": "west-vancouver",
+      "page_url": "/communities/west-vancouver/",
+      "placement": "Bottom of the page, below the listings",
+      "heading": "Frequently asked questions about West Vancouver",
+      "kicker": "West Vancouver questions",
+      "subheading": "Neighbourhoods, home types, transit and who West Vancouver suits.",
+      "source_html": "/workspace/wahchan-ca-audit/faq/faq-west-vancouver.html",
+      "items": [
+        {
+          "question": "What neighbourhoods are in West Vancouver?",
+          "answer_text": "West Vancouver is a district municipality on the North Shore, hugging the coast west of the Capilano River and climbing the mountain slopes. Its villages each have their own feel: Ambleside, Dundarave, Caulfeild and Horseshoe Bay. Up on the slopes you'll find areas like the British Properties. And Park Royal Shopping Centre, near the eastern edge, doubles as a transit hub. Coastal, green and seriously scenic.",
+          "answer_html": "<p>West Vancouver is a district municipality on the North Shore, hugging the coast west of the Capilano River and climbing the mountain slopes. Its villages each have their own feel: Ambleside, Dundarave, Caulfeild and Horseshoe Bay. Up on the slopes you'll find areas like the British Properties. And Park Royal Shopping Centre, near the eastern edge, doubles as a transit hub. Coastal, green and seriously scenic.</p>"
+        },
+        {
+          "question": "What types of homes are there in West Vancouver?",
+          "answer_text": "Mostly detached houses, whether that's waterfront, hillside or tucked into an established neighbourhood. Apartments and some townhomes cluster around the village centres, especially Ambleside and Dundarave along Marine Drive. The District's Official Community Plan steers new apartment housing to local centres like Ambleside. Wah can help you compare homes, views, lots and strata documents, so you know exactly what you're getting.",
+          "answer_html": "<p>Mostly detached houses, whether that's waterfront, hillside or tucked into an established neighbourhood. Apartments and some townhomes cluster around the village centres, especially Ambleside and Dundarave along Marine Drive. The District's Official Community Plan steers new apartment housing to local centres like Ambleside. Wah can help you compare homes, views, lots and strata documents, so you know exactly what you're getting.</p>"
+        },
+        {
+          "question": "How do you get from West Vancouver to downtown Vancouver?",
+          "answer_text": "By bus, over the Lions Gate Bridge. West Vancouver has no SkyTrain and no SeaBus, so TransLink buses do the heavy lifting. The 250 runs between Horseshoe Bay and Dundarave and downtown Vancouver along Marine Drive, and the 257 is an express between Horseshoe Bay and downtown. Heading east along the Shore? The R2 Marine Drive RapidBus links Park Royal with Lonsdale Quay in North Vancouver and carries on to Metrotown in Burnaby.",
+          "answer_html": "<p>By bus, over the Lions Gate Bridge. West Vancouver has no SkyTrain and no SeaBus, so TransLink buses do the heavy lifting. The 250 runs between Horseshoe Bay and Dundarave and downtown Vancouver along Marine Drive, and the 257 is an express between Horseshoe Bay and downtown. Heading east along the Shore? The R2 Marine Drive RapidBus links Park Royal with Lonsdale Quay in North Vancouver and carries on to Metrotown in Burnaby.</p>"
+        },
+        {
+          "question": "Who does West Vancouver suit?",
+          "answer_text": "If ocean and mountain views, quiet streets and charming village centres like Ambleside, Dundarave and Horseshoe Bay sound like your dream, West Van's calling. Families often look for detached homes near parks and trails, and downsizers might love an apartment near Marine Drive. Wah Chan: Personal Real Estate Corporation, at Skyline West Realty, works with buyers and sellers all over Metro Vancouver and speaks English and Cantonese. Fancy a coffee to chat about it?",
+          "answer_html": "<p>If ocean and mountain views, quiet streets and charming village centres like Ambleside, Dundarave and Horseshoe Bay sound like your dream, West Van's calling. Families often look for detached homes near parks and trails, and downsizers might love an apartment near Marine Drive. Wah Chan: Personal Real Estate Corporation, at Skyline West Realty, works with buyers and sellers all over Metro Vancouver and speaks English and Cantonese. Fancy a coffee to chat about it?</p>"
+        }
+      ]
+    },
+    {
+      "id": "langley",
+      "page_url": "/communities/Langley/",
+      "placement": "Bottom of the page, below the listings",
+      "heading": "Frequently asked questions about Langley",
+      "kicker": "Langley questions",
+      "subheading": "The City and Township of Langley, home types, transit and who Langley suits.",
+      "source_html": "/workspace/wahchan-ca-audit/faq/faq-langley.html",
+      "items": [
+        {
+          "question": "What is the difference between the City of Langley and the Township of Langley?",
+          "answer_text": "Two Langleys, two separate municipalities. The City of Langley is the compact urban centre in the middle. The Township of Langley is the much bigger municipality wrapped around it on most sides, with communities like Aldergrove, Brookswood-Fernridge, Fort Langley, Murrayville, Walnut Grove and Willoughby-Willowbrook, plus rural areas. Fun fact: Fort Langley is in the Township, not the City. Each has its own council and bylaws, so confirm which one a home is in.",
+          "answer_html": "<p>Two Langleys, two separate municipalities. The City of Langley is the compact urban centre in the middle. The Township of Langley is the much bigger municipality wrapped around it on most sides, with communities like Aldergrove, Brookswood-Fernridge, Fort Langley, Murrayville, Walnut Grove and Willoughby-Willowbrook, plus rural areas. Fun fact: Fort Langley is in the Township, not the City. Each has its own council and bylaws, so confirm which one a home is in.</p>"
+        },
+        {
+          "question": "What types of homes are there in Langley?",
+          "answer_text": "Langley's got range. The City of Langley offers apartments, townhomes and established residential streets around its downtown. In the Township, Willoughby is full of newer townhouse and single-family neighbourhoods, Walnut Grove is a settled-in suburban favourite, and Brookswood has many larger lots. Then there's Fort Langley, a heritage village on the Fraser River known as the birthplace of BC. Something for pretty much every style.",
+          "answer_html": "<p>Langley's got range. The City of Langley offers apartments, townhomes and established residential streets around its downtown. In the Township, Willoughby is full of newer townhouse and single-family neighbourhoods, Walnut Grove is a settled-in suburban favourite, and Brookswood has many larger lots. Then there's Fort Langley, a heritage village on the Fraser River known as the birthplace of BC. Something for pretty much every style.</p>"
+        },
+        {
+          "question": "Is SkyTrain coming to Langley?",
+          "answer_text": "Yes, it's on the way. The Surrey Langley SkyTrain, named the Dave Barrett Extension by the Province, will extend the Expo Line from King George Station in Surrey to Langley City Centre. Langley gets two stations: Willowbrook in the Township and Langley City Centre in the City. The Province says service is expected to start in 2029, so keep an eye on the official project site for the latest schedule.",
+          "answer_html": "<p>Yes, it's on the way. The Surrey Langley SkyTrain, named the Dave Barrett Extension by the Province, will extend the Expo Line from King George Station in Surrey to Langley City Centre. Langley gets two stations: Willowbrook in the Township and Langley City Centre in the City. The Province says service is expected to start in 2029, so keep an eye on the official project site for the latest schedule.</p>"
+        },
+        {
+          "question": "How do you get around Langley by transit today?",
+          "answer_text": "No SkyTrain yet, so buses do the connecting. TransLink's 502 runs between Langley Centre and Surrey Central Station by way of King George Station, and the 503 runs from Aldergrove through Langley Centre to Surrey Central Station. Up in Walnut Grove, the 555 Port Mann Express links Carvolth Exchange with Lougheed Station in Burnaby, on the Millennium Line. From there, the rest of the SkyTrain network opens up.",
+          "answer_html": "<p>No SkyTrain yet, so buses do the connecting. TransLink's 502 runs between Langley Centre and Surrey Central Station by way of King George Station, and the 503 runs from Aldergrove through Langley Centre to Surrey Central Station. Up in Walnut Grove, the 555 Port Mann Express links Carvolth Exchange with Lougheed Station in Burnaby, on the Millennium Line. From there, the rest of the SkyTrain network opens up.</p>"
+        },
+        {
+          "question": "Who does Langley suit, and can Wah Chan help me there?",
+          "answer_text": "Langley suits buyers craving a bit more room: newer townhomes, detached homes, or a village vibe like Fort Langley, all still in Metro Vancouver. The City of Langley works well for apartment or townhome buyers who want central services close by. Wah Chan: Personal Real Estate Corporation, at Skyline West Realty, helps buyers and sellers in every city across Metro Vancouver, Langley included, and speaks English and Cantonese. Curious? Let's chat.",
+          "answer_html": "<p>Langley suits buyers craving a bit more room: newer townhomes, detached homes, or a village vibe like Fort Langley, all still in Metro Vancouver. The City of Langley works well for apartment or townhome buyers who want central services close by. Wah Chan: Personal Real Estate Corporation, at Skyline West Realty, helps buyers and sellers in every city across Metro Vancouver, Langley included, and speaks English and Cantonese. Curious? Let's chat.</p>"
+        }
+      ]
+    },
+    {
+      "id": "vancouver-west",
+      "page_url": "/communities/Vancouver-West/",
+      "placement": "Bottom of the new Vancouver West community page, below the listings (already included in vancouver-west.md)",
+      "heading": "Frequently asked questions about Vancouver West",
+      "kicker": "Vancouver West questions",
+      "subheading": "West Side neighbourhoods, home types, transit and who Vancouver West suits.",
+      "source_html": "/workspace/wahchan-ca-audit/faq/faq-vancouver-west.html",
+      "items": [
+        {
+          "question": "What is Vancouver West, and which neighbourhoods are in it?",
+          "answer_text": "Vancouver West is the area name Greater Vancouver REALTORS uses on the MLS for the west side of the city and downtown. It takes in beachy Kitsilano, Point Grey and the UBC area, leafy Dunbar, village-centred Kerrisdale, historic Shaughnessy, and Fairview near False Creek, plus Downtown, the West End and Coal Harbour. Add Oakridge, Cambie, South Granville and Marpole, and you've got everything from character-home streets to glass towers. Easy to see why locals just call it the West Side.",
+          "answer_html": "<p>Vancouver West is the area name Greater Vancouver REALTORS uses on the MLS for the west side of the city and downtown. It takes in beachy Kitsilano, Point Grey and the UBC area, leafy Dunbar, village-centred Kerrisdale, historic Shaughnessy, and Fairview near False Creek, plus Downtown, the West End and Coal Harbour. Add Oakridge, Cambie, South Granville and Marpole, and you've got everything from character-home streets to glass towers. Easy to see why locals just call it the West Side.</p>"
+        },
+        {
+          "question": "What types of homes are there in Vancouver West?",
+          "answer_text": "Character homes, post-war houses and newer custom builds line the streets of Point Grey, Dunbar and Kerrisdale, and Shaughnessy is largely residential with many historic homes. Low-rise strata buildings are a big part of life in Kitsilano, Fairview, Kerrisdale and South Granville, while Downtown and the West End have many apartment and condo buildings. Along the Canada Line, the City's Cambie Corridor Plan guides new townhomes and towers. Wah can help you compare buildings, strata documents and street feel.",
+          "answer_html": "<p>Character homes, post-war houses and newer custom builds line the streets of Point Grey, Dunbar and Kerrisdale, and Shaughnessy is largely residential with many historic homes. Low-rise strata buildings are a big part of life in Kitsilano, Fairview, Kerrisdale and South Granville, while Downtown and the West End have many apartment and condo buildings. Along the Canada Line, the City's Cambie Corridor Plan guides new townhomes and towers. Wah can help you compare buildings, strata documents and street feel.</p>"
+        },
+        {
+          "question": "How do you get around Vancouver West by transit?",
+          "answer_text": "The Canada Line is the spine, running under Cambie Street with stations including Olympic Village, Broadway-City Hall, King Edward, Oakridge-41st and Langara-49th. Downtown and the West End are served by the Expo and Canada lines at stations like Waterfront, Burrard, Granville and Vancouver City Centre. Along Broadway, the 99 B-Line is the workhorse for now, and TransLink says the Broadway Subway extension of the Millennium Line to Arbutus is scheduled to open in 2027.",
+          "answer_html": "<p>The Canada Line is the spine, running under Cambie Street with stations including Olympic Village, Broadway-City Hall, King Edward, Oakridge-41st and Langara-49th. Downtown and the West End are served by the Expo and Canada lines at stations like Waterfront, Burrard, Granville and Vancouver City Centre. Along Broadway, the 99 B-Line is the workhorse for now, and TransLink says the Broadway Subway extension of the Millennium Line to Arbutus is scheduled to open in 2027.</p>"
+        },
+        {
+          "question": "Who does Vancouver West suit?",
+          "answer_text": "Kitsilano and Fairview suit people who want beach days, cafes and low-rise living close to the action, and Downtown and the West End are for condo lovers who like walking everywhere. Point Grey, Dunbar, Kerrisdale and Shaughnessy often draw buyers after a detached home on a quiet, tree-lined street, with UBC and Pacific Spirit parkland close by. Wah Chan: Personal Real Estate Corporation, at Skyline West Realty, would be happy to walk the neighbourhoods with you.",
+          "answer_html": "<p>Kitsilano and Fairview suit people who want beach days, cafes and low-rise living close to the action, and Downtown and the West End are for condo lovers who like walking everywhere. Point Grey, Dunbar, Kerrisdale and Shaughnessy often draw buyers after a detached home on a quiet, tree-lined street, with UBC and Pacific Spirit parkland close by. Wah Chan: Personal Real Estate Corporation, at Skyline West Realty, would be happy to walk the neighbourhoods with you.</p>"
+        },
+        {
+          "question": "Can Wah Chan help me buy or sell a home in Vancouver West?",
+          "answer_text": "Definitely. Wah works with buyers and sellers across Vancouver West and all of Metro Vancouver, with a main focus on Vancouver and Burnaby. He's got over a decade as a Realtor and is a former engineer, so the building, the strata documents and the numbers all get a close look. He speaks English and Cantonese, and he's always up for a face-to-face chat to get to know you. Give him a call or send a note to start the conversation.",
+          "answer_html": "<p>Definitely. Wah works with buyers and sellers across Vancouver West and all of Metro Vancouver, with a main focus on Vancouver and Burnaby. He's got over a decade as a Realtor and is a former engineer, so the building, the strata documents and the numbers all get a close look. He speaks English and Cantonese, and he's always up for a face-to-face chat to get to know you. Give him a call or send a note to start the conversation.</p>"
+        }
+      ],
+      "community_page_items": [
+        {
+          "question": "What is Vancouver West, and which neighbourhoods are in it?",
+          "answer_text": "Vancouver West is the area name Greater Vancouver REALTORS uses on the MLS for the west side of the city and downtown. It takes in beachy Kitsilano, Point Grey and the UBC area, leafy Dunbar, village-centred Kerrisdale, historic Shaughnessy, and Fairview near False Creek, plus Downtown, the West End and Coal Harbour. Add Oakridge, Cambie, South Granville and Marpole, and you have everything from character-home streets to glass towers. No wonder locals just call it the West Side.",
+          "answer_html": "<p>Vancouver West is the area name Greater Vancouver REALTORS uses on the MLS for the west side of the city and downtown. It takes in beachy Kitsilano, Point Grey and the UBC area, leafy Dunbar, village-centred Kerrisdale, historic Shaughnessy, and Fairview near False Creek, plus Downtown, the West End and Coal Harbour. Add Oakridge, Cambie, South Granville and Marpole, and you have everything from character-home streets to glass towers. No wonder locals just call it the West Side.</p>"
+        },
+        {
+          "question": "What types of homes are there in Vancouver West?",
+          "answer_text": "Character homes, post-war houses and newer custom builds line the streets of Point Grey, Dunbar and Kerrisdale, and Shaughnessy is largely residential with many historic homes. Low-rise strata buildings are a big part of life in Kitsilano, Fairview, Kerrisdale and South Granville, while Downtown and the West End have many apartment and condo buildings. Along the Canada Line, the City's Cambie Corridor Plan guides new townhomes and towers. Wah can help you compare buildings, strata documents and street feel.",
+          "answer_html": "<p>Character homes, post-war houses and newer custom builds line the streets of Point Grey, Dunbar and Kerrisdale, and Shaughnessy is largely residential with many historic homes. Low-rise strata buildings are a big part of life in Kitsilano, Fairview, Kerrisdale and South Granville, while Downtown and the West End have many apartment and condo buildings. Along the Canada Line, the City's Cambie Corridor Plan guides new townhomes and towers. Wah can help you compare buildings, strata documents and street feel.</p>"
+        },
+        {
+          "question": "How do you get around Vancouver West by transit?",
+          "answer_text": "The Canada Line is the spine, running under Cambie Street with stations including Olympic Village, Broadway-City Hall, King Edward, Oakridge-41st and Langara-49th. Downtown and the West End are served by the Expo and Canada lines at stations like Waterfront, Burrard, Granville and Vancouver City Centre. Along Broadway, the 99 B-Line is the workhorse for now, and TransLink says the Broadway Subway extension of the Millennium Line to Arbutus is scheduled to open in 2027.",
+          "answer_html": "<p>The Canada Line is the spine, running under Cambie Street with stations including Olympic Village, Broadway-City Hall, King Edward, Oakridge-41st and Langara-49th. Downtown and the West End are served by the Expo and Canada lines at stations like Waterfront, Burrard, Granville and Vancouver City Centre. Along Broadway, the 99 B-Line is the workhorse for now, and TransLink says the Broadway Subway extension of the Millennium Line to Arbutus is scheduled to open in 2027.</p>"
+        },
+        {
+          "question": "Who does Vancouver West suit?",
+          "answer_text": "Kitsilano and Fairview suit people who want beach days, cafes and low-rise living close to the action, and Downtown and the West End are for condo lovers who like walking everywhere. Point Grey, Dunbar, Kerrisdale and Shaughnessy often draw buyers after a detached home on a quiet, tree-lined street, with UBC and Pacific Spirit parkland close by. Wah Chan: Personal Real Estate Corporation, at Skyline West Realty, would be happy to walk the neighbourhoods with you.",
+          "answer_html": "<p>Kitsilano and Fairview suit people who want beach days, cafes and low-rise living close to the action, and Downtown and the West End are for condo lovers who like walking everywhere. Point Grey, Dunbar, Kerrisdale and Shaughnessy often draw buyers after a detached home on a quiet, tree-lined street, with UBC and Pacific Spirit parkland close by. Wah Chan: Personal Real Estate Corporation, at Skyline West Realty, would be happy to walk the neighbourhoods with you.</p>"
+        },
+        {
+          "question": "Can Wah Chan help me buy or sell a home in Vancouver West?",
+          "answer_text": "Definitely. Wah works with buyers and sellers across Vancouver West and all of Metro Vancouver, with a main focus on Vancouver and Burnaby. He has over a decade as a Realtor and is a former engineer, so the building, the strata documents and the numbers all get a close look. He speaks English and Cantonese, and he is always up for a face-to-face chat to get to know you. Give him a call or send a note to start the conversation.",
+          "answer_html": "<p>Definitely. Wah works with buyers and sellers across Vancouver West and all of Metro Vancouver, with a main focus on Vancouver and Burnaby. He has over a decade as a Realtor and is a former engineer, so the building, the strata documents and the numbers all get a close look. He speaks English and Cantonese, and he is always up for a face-to-face chat to get to know you. Give him a call or send a note to start the conversation.</p>"
+        }
+      ],
+      "community_page_note": "Use community_page_items for the new vancouver-west page: same facts, written without contractions to match the page copy. items is the standalone FAQ draft wording.",
+      "matches_community_page_copy": false
+    },
+    {
+      "id": "tri-cities",
+      "page_url": "/communities/Tri-Cities/",
+      "placement": "Bottom of the new Tri-Cities community page, below the listings (already included in tri-cities.md)",
+      "heading": "Frequently asked questions about the Tri-Cities",
+      "kicker": "Tri-Cities questions",
+      "subheading": "Coquitlam, Port Coquitlam and Port Moody: communities, home types, transit and who the Tri-Cities suit.",
+      "source_html": "/workspace/wahchan-ca-audit/faq/faq-tri-cities.html",
+      "items": [
+        {
+          "question": "What are the Tri-Cities, and which communities are in them?",
+          "answer_text": "The Tri-Cities are three neighbouring cities in the northeast of Metro Vancouver: Coquitlam, Port Coquitlam and Port Moody. Coquitlam stretches from town centres like Coquitlam Centre and Burquitlam up to Burke Mountain. Port Moody wraps around the head of Burrard Inlet, with its waterfront and Rocky Point Park, and Port Coquitlam sits along the Pitt and Fraser rivers, with its own Traboulay PoCo Trail. Three cities, three personalities, one handy corner of the region.",
+          "answer_html": "<p>The Tri-Cities are three neighbouring cities in the northeast of Metro Vancouver: Coquitlam, Port Coquitlam and Port Moody. Coquitlam stretches from town centres like Coquitlam Centre and Burquitlam up to Burke Mountain. Port Moody wraps around the head of Burrard Inlet, with its waterfront and Rocky Point Park, and Port Coquitlam sits along the Pitt and Fraser rivers, with its own Traboulay PoCo Trail. Three cities, three personalities, one handy corner of the region.</p>"
+        },
+        {
+          "question": "What types of homes are there in the Tri-Cities?",
+          "answer_text": "A little of everything. Condos and newer towers cluster around SkyTrain stations and town centres like Coquitlam Centre, Burquitlam, Moody Centre and Inlet Centre, often with shops and restaurants close by. Townhomes and detached homes are common in established neighbourhoods and up on Burke Mountain in Coquitlam, while Port Coquitlam has plenty of family-friendly residential streets. Want help comparing a condo building, a townhome complex and a detached home? Wah can walk you through the differences.",
+          "answer_html": "<p>A little of everything. Condos and newer towers cluster around SkyTrain stations and town centres like Coquitlam Centre, Burquitlam, Moody Centre and Inlet Centre, often with shops and restaurants close by. Townhomes and detached homes are common in established neighbourhoods and up on Burke Mountain in Coquitlam, while Port Coquitlam has plenty of family-friendly residential streets. Want help comparing a condo building, a townhome complex and a detached home? Wah can walk you through the differences.</p>"
+        },
+        {
+          "question": "How do you get around the Tri-Cities by transit?",
+          "answer_text": "SkyTrain's Millennium Line reaches into the Tri-Cities on the Evergreen Extension, which opened in 2016. Its stations include Burquitlam in Coquitlam, Moody Centre and Inlet Centre in Port Moody, and Coquitlam Central, Lincoln and Lafarge Lake-Douglas in Coquitlam. Moody Centre and Coquitlam Central also connect to the West Coast Express commuter train, which stops in Port Coquitlam too. Buses fill in the rest, and Port Moody's waterfront trails are lovely for a stroll.",
+          "answer_html": "<p>SkyTrain's Millennium Line reaches into the Tri-Cities on the Evergreen Extension, which opened in 2016. Its stations include Burquitlam in Coquitlam, Moody Centre and Inlet Centre in Port Moody, and Coquitlam Central, Lincoln and Lafarge Lake-Douglas in Coquitlam. Moody Centre and Coquitlam Central also connect to the West Coast Express commuter train, which stops in Port Coquitlam too. Buses fill in the rest, and Port Moody's waterfront trails are lovely for a stroll.</p>"
+        },
+        {
+          "question": "Who do the Tri-Cities suit?",
+          "answer_text": "If you want SkyTrain access, parks and trails, and a mix of housing without living in downtown Vancouver, the Tri-Cities are worth a look. Condo buyers often eye the stations at Coquitlam Centre, Burquitlam and Moody Centre, while families often look at Port Coquitlam, Burke Mountain and the quieter residential streets. Outdoor fans get Burke Mountain, Belcarra Regional Park and Port Moody's Shoreline Trail nearby. Wah speaks English and Cantonese, and he'd love to show you around.",
+          "answer_html": "<p>If you want SkyTrain access, parks and trails, and a mix of housing without living in downtown Vancouver, the Tri-Cities are worth a look. Condo buyers often eye the stations at Coquitlam Centre, Burquitlam and Moody Centre, while families often look at Port Coquitlam, Burke Mountain and the quieter residential streets. Outdoor fans get Burke Mountain, Belcarra Regional Park and Port Moody's Shoreline Trail nearby. Wah speaks English and Cantonese, and he'd love to show you around.</p>"
+        },
+        {
+          "question": "Can Wah Chan help me buy or sell a home in the Tri-Cities?",
+          "answer_text": "Yes. Wah Chan: Personal Real Estate Corporation, Realtor & Property Manager at Skyline West Realty, works with buyers and sellers across the Tri-Cities and all of Metro Vancouver, with a main focus on Vancouver and Burnaby. As a former engineer, he likes to look closely at the building, the strata documents and the numbers before you decide. Whether you're buying your first condo or selling a family home, he's happy to meet face to face and talk it through.",
+          "answer_html": "<p>Yes. Wah Chan: Personal Real Estate Corporation, Realtor &amp; Property Manager at Skyline West Realty, works with buyers and sellers across the Tri-Cities and all of Metro Vancouver, with a main focus on Vancouver and Burnaby. As a former engineer, he likes to look closely at the building, the strata documents and the numbers before you decide. Whether you're buying your first condo or selling a family home, he's happy to meet face to face and talk it through.</p>"
+        }
+      ],
+      "community_page_items": [
+        {
+          "question": "What are the Tri-Cities, and which communities are in them?",
+          "answer_text": "The Tri-Cities are three neighbouring cities in the northeast of Metro Vancouver: Coquitlam, Port Coquitlam and Port Moody. Coquitlam stretches from town centres like Coquitlam Centre and Burquitlam up to Burke Mountain. Port Moody wraps around the head of Burrard Inlet, with its waterfront and Rocky Point Park, and Port Coquitlam sits along the Pitt and Fraser rivers, with its own Traboulay PoCo Trail. Three cities, three personalities, one handy corner of the region.",
+          "answer_html": "<p>The Tri-Cities are three neighbouring cities in the northeast of Metro Vancouver: Coquitlam, Port Coquitlam and Port Moody. Coquitlam stretches from town centres like Coquitlam Centre and Burquitlam up to Burke Mountain. Port Moody wraps around the head of Burrard Inlet, with its waterfront and Rocky Point Park, and Port Coquitlam sits along the Pitt and Fraser rivers, with its own Traboulay PoCo Trail. Three cities, three personalities, one handy corner of the region.</p>"
+        },
+        {
+          "question": "What types of homes are there in the Tri-Cities?",
+          "answer_text": "A little of everything. Condos and newer towers cluster around SkyTrain stations and town centres like Coquitlam Centre, Burquitlam, Moody Centre and Inlet Centre, often with shops and restaurants close by. Townhomes and detached homes are common in established neighbourhoods and up on Burke Mountain in Coquitlam, while Port Coquitlam has plenty of family-friendly residential streets. Want help comparing a condo building, a townhome complex and a detached home? Wah can walk you through the differences.",
+          "answer_html": "<p>A little of everything. Condos and newer towers cluster around SkyTrain stations and town centres like Coquitlam Centre, Burquitlam, Moody Centre and Inlet Centre, often with shops and restaurants close by. Townhomes and detached homes are common in established neighbourhoods and up on Burke Mountain in Coquitlam, while Port Coquitlam has plenty of family-friendly residential streets. Want help comparing a condo building, a townhome complex and a detached home? Wah can walk you through the differences.</p>"
+        },
+        {
+          "question": "How do you get around the Tri-Cities by transit?",
+          "answer_text": "SkyTrain's Millennium Line reaches into the Tri-Cities on the Evergreen Extension, which opened in 2016. Its stations include Burquitlam in Coquitlam, Moody Centre and Inlet Centre in Port Moody, and Coquitlam Central, Lincoln and Lafarge Lake-Douglas in Coquitlam. Moody Centre and Coquitlam Central also connect to the West Coast Express commuter train, which stops in Port Coquitlam too. Buses fill in the rest, and Port Moody's waterfront trails are lovely for a stroll.",
+          "answer_html": "<p>SkyTrain's Millennium Line reaches into the Tri-Cities on the Evergreen Extension, which opened in 2016. Its stations include Burquitlam in Coquitlam, Moody Centre and Inlet Centre in Port Moody, and Coquitlam Central, Lincoln and Lafarge Lake-Douglas in Coquitlam. Moody Centre and Coquitlam Central also connect to the West Coast Express commuter train, which stops in Port Coquitlam too. Buses fill in the rest, and Port Moody's waterfront trails are lovely for a stroll.</p>"
+        },
+        {
+          "question": "Who do the Tri-Cities suit?",
+          "answer_text": "If you want SkyTrain access, parks and trails, and a mix of housing without living in downtown Vancouver, the Tri-Cities are worth a look. Condo buyers often eye the stations at Coquitlam Centre, Burquitlam and Moody Centre, while families often look at Port Coquitlam, Burke Mountain and the quieter residential streets. Outdoor fans get Burke Mountain, Belcarra Regional Park and Port Moody's Shoreline Trail nearby. Wah speaks English and Cantonese, and he would love to show you around.",
+          "answer_html": "<p>If you want SkyTrain access, parks and trails, and a mix of housing without living in downtown Vancouver, the Tri-Cities are worth a look. Condo buyers often eye the stations at Coquitlam Centre, Burquitlam and Moody Centre, while families often look at Port Coquitlam, Burke Mountain and the quieter residential streets. Outdoor fans get Burke Mountain, Belcarra Regional Park and Port Moody's Shoreline Trail nearby. Wah speaks English and Cantonese, and he would love to show you around.</p>"
+        },
+        {
+          "question": "Can Wah Chan help me buy or sell a home in the Tri-Cities?",
+          "answer_text": "Yes. Wah Chan: Personal Real Estate Corporation, Realtor and Property Manager at Skyline West Realty, works with buyers and sellers across the Tri-Cities and all of Metro Vancouver, with a main focus on Vancouver and Burnaby. As a former engineer, he likes to look closely at the building, the strata documents and the numbers before you decide. Whether you are buying your first condo or selling a family home, he is happy to meet face to face and talk it through.",
+          "answer_html": "<p>Yes. Wah Chan: Personal Real Estate Corporation, Realtor and Property Manager at Skyline West Realty, works with buyers and sellers across the Tri-Cities and all of Metro Vancouver, with a main focus on Vancouver and Burnaby. As a former engineer, he likes to look closely at the building, the strata documents and the numbers before you decide. Whether you are buying your first condo or selling a family home, he is happy to meet face to face and talk it through.</p>"
+        }
+      ],
+      "community_page_note": "Use community_page_items for the new tri-cities page: same facts, written without contractions to match the page copy. items is the standalone FAQ draft wording.",
+      "matches_community_page_copy": false
+    }
+  ]
+}
