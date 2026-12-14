@@ -1,0 +1,1322 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+    <head>
+<base href="https://www.wahchan.ca/">
+<meta name="robots" content="noindex,nofollow">
+        
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+        <title>Sellers</title>
+        <meta name="description" content=" ">
+        <meta name="keywords" content=" " />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+
+        <link rel="stylesheet" href="/Themes/Responsive/css/global.css">
+        <link rel="stylesheet" href="/Themes/Responsive/css/ColorChanges.css">
+        
+	    	 
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+        integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+
+        <!--[if lt IE 9]>
+            <script src="/Themes/Responsive/js/vendor/html5-3.6-respond-1.1.0.min.js"></script>
+            <script src="https://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js"></script>
+        <![endif]-->
+
+				<script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Wah Chan Personal Real Estate Corporation","alternateName":"Wah Chan","url":"https://www.wahchan.ca/","telephone":"+1-778-770-5302","email":"Inquire@WahChan.ca","address":{"@type":"PostalAddress","streetAddress":"1269 Nanaimo Street","addressLocality":"Vancouver","addressRegion":"BC","postalCode":"V5L 4T5","addressCountry":"CA"},"areaServed":["Vancouver","East Vancouver","Burnaby","North Vancouver","West Vancouver"],"parentOrganization":{"@type":"RealEstateOrganization","name":"Skyline West Realty","address":{"@type":"PostalAddress","streetAddress":"1269 Nanaimo Street","addressLocality":"Vancouver","addressRegion":"BC","postalCode":"V5L 4T5","addressCountry":"CA"}}}</script>
+<!-- wahchan.ca redesign: append to Global Content > BeforeHeadCode, AFTER the existing JSON-LD block. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* ==========================================================================
+   wahchan.ca redesign: global styles (draft, 2026-12-08)
+   Install: AgentLocator > Websites > Global Content > BeforeHeadCode,
+   inside a style element, after the existing JSON-LD (see before-head-code.html).
+   BeforeHeadCode lands in <head> after global.css but BEFORE the theme's inline
+   style blocks and custom.css, so rules are prefixed with "body" for weight
+   and use !important only where a theme rule would otherwise win.
+   IDX safety: listing cards, the search form and the results page get
+   cosmetic rules only (colour, type, borders, radius). No layout, float,
+   width, display or position changes on IDX markup, and no animation on it.
+   ========================================================================== */
+
+:root{
+  --wc-ink:#0f1e2e;        /* deep navy */
+  --wc-ink-2:#18293b;      /* navy, raised */
+  --wc-char:#2a2f36;       /* body text */
+  --wc-muted:#6b7178;      /* secondary text */
+  --wc-paper:#f7f4ee;      /* warm white */
+  --wc-paper-2:#efe9df;    /* warm white, deeper */
+  --wc-line:#e2dacd;       /* hairline */
+  --wc-gold:#a8865a;       /* muted bronze accent */
+  --wc-gold-2:#8c6d45;     /* bronze, hover */
+  --wc-serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --wc-sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  /* the theme reads these variables; re-pointing them recolours its own blocks */
+  --primaryDark:#0f1e2e;
+  --primaryDarker:#0a1520;
+  --secondaryLight:#a8865a;
+  --secondaryDarker:#8c6d45;
+}
+
+/* ---------- Base type ---------- */
+html body{font-family:var(--wc-sans);color:var(--wc-char);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body h1,body h2,body h3,body .titles.large{font-family:var(--wc-serif);color:var(--wc-ink);font-weight:500;letter-spacing:.005em}
+body p{line-height:1.7}
+body a{color:var(--wc-gold-2)}
+body a:hover{color:var(--wc-ink)}
+
+/* ---------- Header and navigation (#menu2) ---------- */
+body #menu2.nav-cont{background:rgba(15,30,46,.94)!important;border-bottom:1px solid rgba(168,134,90,.35)}
+/* no backdrop-filter/transform here: it would trap the fixed mobile menu inside the header */
+body #menu2 .top-bar-cust,body #menu2 .top-bar-cust a{font-family:var(--wc-sans);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(247,244,238,.78)!important}
+body #menu2 .top-bar-cust a:hover{color:#fff!important}
+body #menu2 .navbar-brand img{max-height:70px;width:auto}
+body #menu2 .navbar-nav .nav-link{font-family:var(--wc-sans);font-size:12.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--wc-paper)!important;padding-left:14px!important;padding-right:14px!important;position:relative}
+body #menu2 .navbar-nav .nav-link:after{content:"";position:absolute;left:14px;right:14px;bottom:2px;height:1px;background:var(--wc-gold);transform:scaleX(0);transform-origin:left;transition:transform .35s ease}
+body #menu2 .navbar-nav .nav-item:hover>.nav-link:after{transform:scaleX(1)}
+body #menu2 .dropdown-menu{background:var(--wc-ink)!important;border:1px solid rgba(168,134,90,.35);border-radius:0;padding:8px 0;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+body #menu2 .dropdown-item{font-family:var(--wc-sans);font-size:13px;letter-spacing:.06em;color:var(--wc-paper)!important;padding:9px 20px;background:transparent!important}
+body #menu2 .dropdown-item:hover{color:var(--wc-gold)!important}
+body #menu2 .navbar-toggler,body #menu2 .navbar-toggler span,body #menu2 .navbar-toggler i{color:var(--wc-paper)!important;font-family:var(--wc-sans);letter-spacing:.14em;font-size:12px}
+@media (max-width:1199px){
+  body #menu2 .navbar-collapse{background:var(--wc-ink)!important}
+  body #menu2 .navbar-nav .nav-link:after{display:none}
+}
+
+/* ---------- Shared building blocks (our own wc-* markup only) ---------- */
+body .wc-wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+body .wc-narrow{max-width:820px;margin-left:auto;margin-right:auto}
+body .wc-kicker,body .wc-eyebrow{font-family:var(--wc-sans);font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--wc-gold);margin:0 0 14px}
+body .wc-section-head{text-align:center;max-width:760px;margin:0 auto 48px}
+body .wc-section-head h2,body .wc-intro h2,body .wc-story h2,body .wc-cta h2,body .wc-two-col h2,body .wc-listings-head h2{font-size:clamp(30px,3.4vw,46px);line-height:1.12;margin:0 0 18px}
+body .wc-btn{display:inline-block;font-family:var(--wc-sans);font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;text-decoration:none!important;padding:16px 30px;border:1px solid transparent;border-radius:0;transition:background .3s ease,color .3s ease,border-color .3s ease}
+body .wc-btn-gold{background:var(--wc-gold);color:#fff!important;border-color:var(--wc-gold)}
+body .wc-btn-gold:hover{background:var(--wc-gold-2);border-color:var(--wc-gold-2)}
+body .wc-btn-ghost{background:transparent;color:#fff!important;border-color:rgba(255,255,255,.6)}
+body .wc-btn-ghost:hover{background:#fff;color:var(--wc-ink)!important}
+body .wc-btn-outline{background:transparent;color:var(--wc-ink)!important;border-color:var(--wc-ink)}
+body .wc-btn-outline:hover{background:var(--wc-ink);color:#fff!important}
+body .wc-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+body .wc-link{font-family:var(--wc-sans);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none!important;color:var(--wc-ink)!important;border-bottom:1px solid var(--wc-gold);padding-bottom:4px}
+body .wc-link:after{content:"\00a0\2192";color:var(--wc-gold)}
+body .wc-tag{display:inline-block;font-family:var(--wc-sans);font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--wc-gold-2);border:1px solid var(--wc-line);padding:5px 10px;margin-bottom:14px}
+body .wc-story-grid>*,body .wc-feature>*,body .wc-two-col>*,body .wc-cards>*,body .wc-hood-grid>*,body .wc-trust-row>*,body .wc-facts>*{min-width:0}
+body .wc-feature img,body .wc-bg{max-width:100%}
+body .wc-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+body .wc-credits{font-size:11px;line-height:1.5;color:rgba(247,244,238,.55);margin-top:28px}
+body .wc-credits a{color:inherit;text-decoration:underline}
+
+/* ---------- Home hero (our headline + the PremiumBanner widget) ----------
+   The headline block sits right before <div class="position-relative"><div class="owl-carousel banner-carousel">
+<div><img src="https://www.wahchan.ca/userfiles/images/Interior-2.jpg" /></div>
+
+<div><img src="https://www.wahchan.ca/userfiles/images/Interior-20.jpg" /></div>
+
+<div><img src="https://www.wahchan.ca/userfiles/images/Interior-3.jpg" /></div>
+</div><div class="slider-form">
+    <div class="wrapper clearfix">
+       <form class="navbar-form navbar-left" role="search" action="/index.asp" method="get" name="frmHomePageSearch" id="frmHomePageSearch">
+           <input type="hidden" name="PageAction" value="searchresult">
+           <input type="hidden" name="SearchType" id="SearchType" value="">
+           <input type="hidden" id="firstvalue" name="firstvalue" value="">
+           <input type="hidden" id="DontUpdateTotal" name="DontUpdateTotal" value="1">
+           <input type="hidden" name="Sale_Lease" value="sale">
+           <input type="hidden" name="garages" value="any">
+           <input type="hidden" name="kitchens" value="0">
+           <input type="hidden" name="SortOrder" id="SortOrder" value="listDate">
+           <div class="search-banner clearfix">
+               <div class="container clearfix">
+                   <div class="full-50">
+                       <div class="full-70">
+                           <label>City, Community or Address</label>
+                           <div class="main autoCompleteList-con clearfix">
+                               <input name="searchDetails" id="searchDetails" class="input-Community term" autocomplete="OFF" type="text" placeholder="Type any City, Community or Street Name"
+                                   onclick="showAutoCompleteOnClick(); showDots();" onkeypress="return mainSearchAjax(this,event)"
+                                   onkeyup="yespaste=0; mainSearchCharType(event);" onpaste="yespaste=1; " onblur="if (yespaste == 1 || this.value=='') {this.value=this.value; }mainSearchCloseSuggested(); if(this.value=='')this.value='Type any City, Community or Street Name'"
+                                   onfocus="if(this.value=='Type any City, Community or Street Name'){this.value=''}"
+                                   onchange="LoadMapLink();">
+                               <div class="autoc_big">
+                                   <div id="searchajaxdiv" style="visibility:hidden;">
+                                   </div>
+                               </div>
+                           </div>
+                       </div>
+                       <div class="full-30">
+                           <label>Bedroom</label>
+                           <select name="bedrooms">
+                               <option value="any" selected="selected">Any</option>
+                               <option value="1">1+</option>
+                               <option value="2">2+</option>
+                               <option value="3">3+</option>
+                               <option value="4">4+</option>
+                               <option value="5">5+</option>
+                           </select>
+                       </div>
+                   </div>
+                   <div class="full-50">
+                       <div class="full-33">
+                           <label>Bathroom</label>
+                           <select name="bathrooms">
+                               <option value="any" selected="selected">Any</option>
+                               <option value="1">1+</option>
+                               <option value="2">2+</option>
+                               <option value="3">3+</option>
+                               <option value="4">4+</option>
+                               <option value="5">5+</option>
+                           </select>
+                       </div>
+                       <div class="full-33">
+                           <label>Price Range From</label>
+                           <select name="priceRangeFrom" id="priceRangeFrom">
+                               <option value="any" selected="selected">Any</option>
+                               <option value="100">$100</option>
+                               <option value="500">$500</option>
+                               <option value="1000">$1,000</option>
+                               <option value="1500">$1,500</option>
+                               <option value="2000">$2,000</option>
+                               <option value="3000">$3,000</option>
+                               <option value="4000">$4,000</option>
+                               <option value="5000">$5,000</option>
+                               <option value="10000">$10,000</option>
+                               <option value="50000">$50,000</option>
+                               <option value="100000">$100,000</option>
+                               <option value="125000">$125,000</option>
+                               <option value="150000">$150,000</option>
+                               <option value="175000">$175,000</option>
+                               <option value="200000">$200,000</option>
+                               <option value="225000">$225,000</option>
+                               <option value="250000">$250,000</option>
+                               <option value="275000">$275,000</option>
+                               <option value="300000">$300,000</option>
+                               <option value="325000">$325,000</option>
+                               <option value="350000">$350,000</option>
+                               <option value="375000">$375,000</option>
+                               <option value="400000">$400,000</option>
+                               <option value="425000">$425,000</option>
+                               <option value="450000">$450,000</option>
+                               <option value="475000">$475,000</option>
+                               <option value="500000">$500,000</option>
+                               <option value="525000">$525,000</option>
+                               <option value="550000">$550,000</option>
+                               <option value="575000">$575,000</option>
+                               <option value="600000">$600,000</option>
+                               <option value="625000">$625,000</option>
+                               <option value="650000">$650,000</option>
+                               <option value="675000">$675,000</option>
+                               <option value="700000">$700,000</option>
+                               <option value="725000">$725,000</option>
+                               <option value="750000">$750,000</option>
+                               <option value="775000">$775,000</option>
+                               <option value="800000">$800,000</option>
+                               <option value="825000">$825,000</option>
+                               <option value="850000">$850,000</option>
+                               <option value="875000">$875,000</option>
+                               <option value="900000">$900,000</option>
+                               <option value="925000">$925,000</option>
+                               <option value="950000">$950,000</option>
+                               <option value="975000">$975,000</option>
+                               <option value="1000000">$1,000,000</option>
+                               <option value="1100000">$1,100,000</option>
+                               <option value="1300000">$1,300,000</option>
+                               <option value="1500000">$1,500,000</option>
+                               <option value="1700000">$1,700,000</option>
+                               <option value="1900000">$1,900,000</option>
+                               <option value="2000000">$2,000,000</option>
+                               <option value="3000000">$3,000,000</option>
+                               <option value="4000000">$4,000,000</option>
+                           </select>
+                       </div>
+                       <div class="full-33">
+                           <label>Price Range To</label>
+                           <select name="priceRangeTo" id="priceRangeTo">
+                               <option value="any" selected="selected">Any</option>
+                               <option value="100">$100</option>
+                               <option value="500">$500</option>
+                               <option value="1000">$1,000</option>
+                               <option value="1500">$1,500</option>
+                               <option value="2000">$2,000</option>
+                               <option value="3000">$3,000</option>
+                               <option value="4000">$4,000</option>
+                               <option value="5000">$5,000</option>
+                               <option value="10000">$10,000</option>
+                               <option value="50000">$50,000</option>
+                               <option value="100000">$100,000</option>
+                               <option value="125000">$125,000</option>
+                               <option value="150000">$150,000</option>
+                               <option value="175000">$175,000</option>
+                               <option value="200000">$200,000</option>
+                               <option value="225000">$225,000</option>
+                               <option value="250000">$250,000</option>
+                               <option value="275000">$275,000</option>
+                               <option value="300000">$300,000</option>
+                               <option value="325000">$325,000</option>
+                               <option value="350000">$350,000</option>
+                               <option value="375000">$375,000</option>
+                               <option value="400000">$400,000</option>
+                               <option value="425000">$425,000</option>
+                               <option value="450000">$450,000</option>
+                               <option value="475000">$475,000</option>
+                               <option value="500000">$500,000</option>
+                               <option value="525000">$525,000</option>
+                               <option value="550000">$550,000</option>
+                               <option value="575000">$575,000</option>
+                               <option value="600000">$600,000</option>
+                               <option value="625000">$625,000</option>
+                               <option value="650000">$650,000</option>
+                               <option value="675000">$675,000</option>
+                               <option value="700000">$700,000</option>
+                               <option value="725000">$725,000</option>
+                               <option value="750000">$750,000</option>
+                               <option value="775000">$775,000</option>
+                               <option value="800000">$800,000</option>
+                               <option value="825000">$825,000</option>
+                               <option value="850000">$850,000</option>
+                               <option value="875000">$875,000</option>
+                               <option value="900000">$900,000</option>
+                               <option value="925000">$925,000</option>
+                               <option value="950000">$950,000</option>
+                               <option value="975000">$975,000</option>
+                               <option value="1000000">$1,000,000</option>
+                               <option value="1100000">$1,100,000</option>
+                               <option value="1300000">$1,300,000</option>
+                               <option value="1500000">$1,500,000</option>
+                               <option value="1700000">$1,700,000</option>
+                               <option value="1900000">$1,900,000</option>
+                               <option value="2000000">$2,000,000</option>
+                               <option value="3000000">$3,000,000</option>
+                               <option value="4000000">$4,000,000</option>
+                               <option value="10000000">$10,000,000</option>
+                               <option value="15000000">$15,000,000</option>
+                               <option value="20000000">$20,000,000</option>
+                               <option value="25000000">$25,000,000</option>
+                           </select>
+                       </div>
+                   </div>
+               </div>
+               <div class="container clearfix">
+                   <button class="button btn-global" type="submit">Search</button>
+               </div>
+           </div>
+       </form>
+    </div>
+</div>
+</div> and overlays it.
+   ".wc-hero-copy + .position-relative" targets only the banner that follows it. */
+body .wc-hero-copy{position:relative;z-index:6;height:0;overflow:visible}
+body .wc-hero-inner{position:absolute;left:0;right:0;top:clamp(130px,15vh,160px);max-width:1240px;margin:0 auto;padding:0 28px;text-align:center;color:#fff}
+/* display name (p, not a heading) is the big line; H1 sits below it, smaller.
+   Each part of the name is a block span (no <br>: the theme hides br elements), so desktop is
+   "Wah Chan:" / "Personal Real Estate Corporation". On phones, "Personal Real Estate Corporation"
+   is scaled to fit one line (about 35px at 390px wide); the 1.4em negative side margins use the
+   side padding, and overflow is clipped by the hero, so the page never scrolls sideways. */
+body .wc-hero-inner .wc-hero-name{font-family:var(--wc-serif);font-weight:500;color:#fff;font-size:clamp(40px,5.2vw,76px);line-height:1.02;letter-spacing:.002em;margin:0 0 16px;text-wrap:balance;text-shadow:0 2px 30px rgba(0,0,0,.25)}
+body .wc-hero-inner h1.wc-hero-title{font-family:var(--wc-serif);font-weight:500;font-style:italic;color:#fff;font-size:clamp(22px,2.3vw,34px);line-height:1.25;margin:0 0 12px;text-wrap:balance;text-shadow:0 2px 24px rgba(0,0,0,.25)}
+body .wc-hero-inner .wc-hero-name>span{display:block}
+body .wc-hero-inner .wc-hero-brokerage{margin:0 0 22px;letter-spacing:.26em}
+body .wc-hero-inner h1{font-family:var(--wc-serif);font-weight:500;color:#fff;font-size:clamp(40px,5.4vw,76px);line-height:1.04;margin:0 0 20px;text-shadow:0 2px 30px rgba(0,0,0,.25)}
+body .wc-hero-inner .wc-eyebrow{color:#e9d9bf}
+body .wc-hero-inner .wc-lede{font-size:clamp(16px,1.35vw,20px);line-height:1.6;color:rgba(255,255,255,.9);max-width:640px;margin:0 auto}
+body .wc-hero-copy + .position-relative{position:relative;overflow:hidden;background:var(--wc-ink)}
+body .wc-hero-copy + .position-relative:after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(10,21,32,.55) 0%,rgba(10,21,32,.25) 40%,rgba(10,21,32,.7) 100%)}
+body .wc-hero-copy + .position-relative .banner-carousel .owl-item{overflow:hidden}
+body .wc-hero-copy + .position-relative .banner-carousel img{height:max(92vh,760px)!important;width:100%;object-fit:cover}
+/* search panel: glass card, refined fields (cosmetic only; form fields untouched) */
+body .wc-hero-copy + .position-relative .slider-form{z-index:5!important;bottom:9%!important}
+body .wc-hero-copy + .position-relative .search-banner{background:rgba(247,244,238,.94)!important;border-radius:0!important;padding:26px 26px 20px!important;box-shadow:0 30px 60px rgba(0,0,0,.28);border-top:2px solid var(--wc-gold)}
+body .search-banner label{font-family:var(--wc-sans);font-size:11px!important;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--wc-ink)!important}
+body .search-banner input,body .search-banner select{font-family:var(--wc-sans);font-size:14px;color:var(--wc-char);background:#fff!important;border:1px solid var(--wc-line)!important;border-radius:0!important;height:46px!important}
+body .search-banner .button.btn-global{font-family:var(--wc-sans);font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:13px!important;background:var(--wc-ink)!important;color:#fff!important;border-radius:0!important;padding:12px 34px!important}
+body .search-banner .button.btn-global:hover{background:var(--wc-gold)!important}
+
+/* ---------- Trust strip ---------- */
+body .wc-trust{background:var(--wc-ink);color:var(--wc-paper);border-top:1px solid rgba(168,134,90,.4)}
+body .wc-trust-row{display:grid;grid-template-columns:repeat(4,1fr)}
+body .wc-trust-item{display:flex;flex-direction:column;gap:4px;padding:30px 26px;border-left:1px solid rgba(247,244,238,.12);text-decoration:none!important;color:var(--wc-paper)!important;transition:background .3s ease}
+body .wc-trust-item:first-child{border-left:0}
+body a.wc-trust-item:hover{background:rgba(255,255,255,.04)}
+body .wc-trust-item strong{font-family:var(--wc-serif);font-size:23px;font-weight:500;line-height:1.2;color:#fff}
+body .wc-trust-item span{font-size:13px;color:rgba(247,244,238,.68)}
+body .wc-trust-item .wc-trust-label{font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--wc-gold)}
+body .wc-stars{color:var(--wc-gold)!important;font-size:15px!important;letter-spacing:.18em}
+
+/* ---------- Intro ---------- */
+body .wc-intro{background:var(--wc-paper);padding:110px 0 100px;text-align:center}
+body .wc-intro p{font-size:18px;color:var(--wc-char);margin:0 auto 18px;max-width:760px}
+
+/* ---------- Services ---------- */
+body .wc-services{background:#fff;padding:110px 0}
+body .wc-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+body .wc-card{position:relative;background:#fff;border:1px solid var(--wc-line);padding:44px 36px 40px;transition:transform .45s ease,box-shadow .45s ease,border-color .45s ease}
+body .wc-card:before{content:"";position:absolute;left:0;top:0;height:2px;width:0;background:var(--wc-gold);transition:width .5s ease}
+body .wc-card:hover{transform:translateY(-4px);box-shadow:0 24px 50px rgba(15,30,46,.09);border-color:transparent}
+body .wc-card:hover:before{width:100%}
+body .wc-card-num{display:block;font-family:var(--wc-serif);font-size:44px;line-height:1;color:var(--wc-gold);margin-bottom:22px}
+body .wc-card h3{font-size:32px;margin:0 0 14px}
+body .wc-card p{font-size:15.5px;color:var(--wc-muted);margin:0 0 26px}
+
+/* ---------- Story ---------- */
+body .wc-story{background:var(--wc-ink);color:var(--wc-paper);padding:120px 0}
+body .wc-story-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:80px;align-items:center}
+body .wc-story h2{color:#fff}
+body .wc-story p{font-size:17px;color:rgba(247,244,238,.8)}
+body .wc-story .wc-btn-outline{color:#fff!important;border-color:var(--wc-gold);margin-top:16px}
+body .wc-story .wc-btn-outline:hover{background:var(--wc-gold)}
+body .wc-story-points{list-style:none;margin:0;padding:0;counter-reset:wc}
+body .wc-story-points li{counter-increment:wc;position:relative;padding:28px 0 28px 70px;border-top:1px solid rgba(247,244,238,.14)}
+body .wc-story-points li:last-child{border-bottom:1px solid rgba(247,244,238,.14)}
+body .wc-story-points li:before{content:"0" counter(wc);position:absolute;left:0;top:26px;font-family:var(--wc-serif);font-size:34px;color:var(--wc-gold)}
+body .wc-story-points h3{color:#fff;font-size:27px;margin:0 0 6px}
+body .wc-story-points p{margin:0;font-size:15.5px}
+
+/* ---------- Featured Communities widget (CommunitiesPremium5): cosmetic ---------- */
+body #communities5 .communities-cont{background:var(--wc-paper);padding:110px 0 90px!important}
+body #communities5 .titles.large,body .listings .titles.large,body .container-fluid>.titles.large,body .gr .titles.large{font-family:var(--wc-serif)!important;font-size:clamp(30px,3.2vw,44px)!important;font-weight:500!important;text-transform:none!important;letter-spacing:.005em!important;color:var(--wc-ink)!important}
+body #communities5 .comm a{display:block;overflow:hidden}
+body #communities5 .comm img{filter:none!important;transition:transform 1.2s ease}
+body #communities5 .comm a:hover img{transform:scale(1.05)}
+body #communities5 .comm .overlay{background:linear-gradient(180deg,rgba(15,30,46,.05),rgba(15,30,46,.65))!important;opacity:1!important}
+body #communities5 .comm h2,body #communities5 .comm h2 span{font-family:var(--wc-serif)!important;font-weight:500!important;letter-spacing:.02em!important}
+body #communities5 .comm p{font-family:var(--wc-sans)!important;font-size:12px!important;letter-spacing:.24em!important}
+
+/* ---------- CTA band ---------- */
+body .wc-cta{position:relative;overflow:hidden;background:var(--wc-ink);color:#fff;padding:130px 0;text-align:center}
+body .wc-cta .wc-bg{opacity:.32;filter:grayscale(20%)}
+body .wc-cta:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,30,46,.6),rgba(15,30,46,.85));z-index:1}
+body .wc-cta-inner{position:relative;z-index:2;max-width:820px;margin:0 auto;padding:0 28px}
+body .wc-cta h2{color:#fff}
+body .wc-cta p{color:rgba(247,244,238,.85);font-size:18px}
+body .wc-cta .wc-actions{justify-content:center}
+body .wc-cta .wc-fine{font-size:12px!important;letter-spacing:.14em;text-transform:uppercase;color:rgba(247,244,238,.6)!important;margin-top:34px}
+
+/* ---------- Listing carousels (featured and sold): cosmetic only ---------- */
+body section#listings3 .listings{padding:90px 0 40px}
+body section#listings3 .listing{background:#fff;box-shadow:0 14px 34px rgba(15,30,46,.08)}
+body section#listings3 .listing-info{background:var(--wc-ink)!important;font-family:var(--wc-sans)}
+body section#listings3 .listing-info span{font-family:var(--wc-serif)!important;color:#e2c79f!important}
+body section#listings3 .listing .more{background:var(--wc-gold)!important;font-family:var(--wc-sans);font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+body .owl-theme .owl-dots .owl-dot.active span,body .owl-theme .owl-dots .owl-dot:hover span{background:var(--wc-gold)!important}
+
+/* ---------- Featured Services tiles ---------- */
+body figure.button-effect-ten{background:var(--wc-ink)!important}
+body .service1 figure h2{font-family:var(--wc-serif)!important;color:#fff!important;text-transform:none;font-size:30px!important;letter-spacing:.01em;text-shadow:0 1px 14px rgba(0,0,0,.35)}
+
+/* ---------- About (PremiumAbout3) ---------- */
+body #about3 .about-right-box{background:var(--wc-paper)!important}
+body #about3 .about-right-box h2{font-family:var(--wc-serif)!important;background:var(--wc-ink)!important;color:#fff!important;font-weight:500;letter-spacing:.04em}
+body #about3 .about-content{font-family:var(--wc-sans);font-size:16px;line-height:1.75;color:var(--wc-char)}
+
+/* ---------- Google reviews block ---------- */
+body .gr{padding-top:90px!important;padding-bottom:90px!important}
+body .gr .btn-global,body #form5 .btn-global{background:var(--wc-ink)!important;color:#fff!important;font-family:var(--wc-sans);font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:12px;border-radius:0!important;padding:14px 30px}
+body .gr .btn-global:hover,body #form5 .btn-global:hover{background:var(--wc-gold)!important}
+
+/* ---------- Contact form block (#form5): cosmetic, form untouched ---------- */
+body #form5 .main-footer-info{background:var(--wc-ink)!important}
+body #form5 .main-footer-info a,body #form5 .main-footer-info div{font-family:var(--wc-sans)}
+body #form5 .main-footer-form{background:var(--wc-paper)}
+body #form5 .main-footer-form input,body #form5 .main-footer-form textarea{font-family:var(--wc-sans);background:transparent;border-color:var(--wc-line)!important}
+
+/* ---------- Footer ---------- */
+body footer .modul-1{background:var(--wc-paper)}
+body footer .modul-3{background:#0a1520!important;color:rgba(247,244,238,.6)}
+body footer .modul-3 .legal-text,body footer .modul-3 .copyright-links,body footer .modul-3 .copyright-links a{font-family:var(--wc-sans);color:rgba(247,244,238,.62)!important}
+body footer .modul-3 .copyright-co span[itemprop="legalName"]{color:#fff}
+body footer .modul-4{background:#07101a!important}
+body footer .modul-4 .powered-text,body footer .modul-4 .powered-text a{color:rgba(247,244,238,.45)!important;font-family:var(--wc-sans)}
+
+/* ---------- Community pages (e.g. /communities/Burnaby/) ---------- */
+body .header-con:empty{display:none}
+body .crumbs{font-family:var(--wc-sans)}
+body ul.wrapper.crumbs{margin-left:auto!important;margin-right:auto!important;padding-left:0!important;float:none!important}
+body .container.margin-b-30:has(>.crumbs){background:var(--wc-paper-2);box-shadow:0 0 0 100vmax var(--wc-paper-2);clip-path:inset(0 -100vmax);margin-bottom:0!important;padding-top:12px;padding-bottom:12px}
+body .crumbs h1.crumb.last{font-family:var(--wc-sans)!important;font-size:12px!important;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--wc-ink)!important}
+body .container.padding-t-30:has(>.comm-content-top){padding-top:0!important}
+/* Burnaby top region */
+body .comm-content-top .wc-page-hero{position:relative;overflow:hidden;width:100vw;margin-left:calc(50% - 50vw);min-height:620px;display:flex;align-items:flex-end;background:var(--wc-ink);color:#fff}
+body .comm-content-top .wc-page-hero:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(10,21,32,.15) 0%,rgba(10,21,32,.35) 45%,rgba(10,21,32,.85) 100%)}
+body .wc-page-hero-inner{position:relative;z-index:2;width:100%;max-width:1336px;margin:0 auto;padding:0 28px 80px}
+body .wc-page-hero-inner h2{color:#fff;font-size:clamp(38px,4.8vw,68px);line-height:1.05;max-width:880px;margin:0 0 20px}
+body .wc-page-hero-inner .wc-eyebrow{color:#e9d9bf}
+body .wc-page-hero-inner .wc-lede{font-size:clamp(16px,1.3vw,19px);color:rgba(255,255,255,.88);max-width:680px}
+body .wc-facts{display:grid;grid-template-columns:repeat(4,1fr);width:100vw;margin-left:calc(50% - 50vw);background:var(--wc-ink);border-top:1px solid rgba(168,134,90,.4);padding:0 max(28px,calc(50vw - 640px))}
+body .wc-fact{padding:28px 24px;border-left:1px solid rgba(247,244,238,.12)}
+body .wc-fact:first-child{border-left:0;padding-left:0}
+body .wc-fact-label{display:block;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--wc-gold);margin-bottom:6px}
+body .wc-fact strong{font-family:var(--wc-serif);font-size:21px;font-weight:500;line-height:1.25;color:#fff}
+body .wc-bby-intro{padding:80px 0 20px;text-align:center}
+body .wc-bby-intro p{font-size:19px;color:var(--wc-char)}
+body .wc-guide{padding:60px 0 40px}
+body .wc-feature{display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:center;margin:0 0 80px}
+body .wc-feature img{width:100%;height:440px;object-fit:cover;display:block}
+body .wc-feature-flip img{order:2}
+body .wc-feature h3,body .wc-hood h3{font-size:36px;margin:0 0 12px}
+body .wc-feature p{font-size:17px;color:var(--wc-muted)}
+body .wc-hood-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:20px}
+body .wc-hood{background:var(--wc-paper);padding:34px 30px;border-top:2px solid var(--wc-gold)}
+body .wc-hood h3{font-size:28px}
+body .wc-hood p{font-size:15px;color:var(--wc-muted);margin:0}
+body .wc-hood:last-child:nth-child(3n+2){grid-column:span 2}
+body .wc-two-col{display:grid;grid-template-columns:1fr 1fr;gap:64px;padding:70px 0;border-top:1px solid var(--wc-line);border-bottom:1px solid var(--wc-line);margin:20px 0 0}
+body .wc-two-col h2{font-size:clamp(26px,2.4vw,34px)!important}
+body .wc-two-col p{font-size:16px;color:var(--wc-char)}
+body .wc-listings-head{text-align:center;padding:80px 0 10px;scroll-margin-top:120px}
+/* Burnaby bottom region */
+body .wc-cta-compact{width:100vw;margin-left:calc(50% - 50vw);padding:110px 0}
+body .wc-more-hoods{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 28px;padding:44px 0 10px;font-family:var(--wc-sans)}
+body .wc-more-hoods .wc-kicker{margin:0 12px 0 0;width:100%;text-align:center}
+body .wc-more-hoods a{font-family:var(--wc-serif);font-size:22px;color:var(--wc-ink)!important;text-decoration:none!important;border-bottom:1px solid transparent}
+body .wc-more-hoods a:hover{border-color:var(--wc-gold)}
+body .comm-content-top~* .wc-credits,body .wc-more-hoods + .wc-credits{color:var(--wc-muted);text-align:center}
+/* listing results page: cosmetic only */
+body .search-sort-con .titles.medium,body .search-sort-con p{font-family:var(--wc-sans)}
+body .properties .property{border-radius:2px;box-shadow:0 10px 26px rgba(15,30,46,.08)}
+body .sidebar .submit-btn,body .search-all .btn{background:var(--wc-ink)!important;border-radius:0!important;letter-spacing:.14em}
+body .pagination a.selected,body .pagination a:hover{background:var(--wc-gold)!important;color:#fff!important}
+
+/* ---------- Motion (CSS half; JS half lives in after-body-motion.html) ----------
+   Text is always in the HTML and visible without JS. Hiding for scroll-reveal only
+   happens after the script adds .wc-motion to <html>. Nothing IDX-rendered is animated. */
+@keyframes wcKenBurns{0%{transform:scale(1.02) translate3d(0,0,0)}100%{transform:scale(1.14) translate3d(-1.5%,-1%,0)}}
+@keyframes wcFadeUp{0%{opacity:0;transform:translate3d(0,22px,0)}100%{opacity:1;transform:none}}
+body .wc-hero-copy + .position-relative .banner-carousel img{animation:wcKenBurns 26s ease-in-out infinite alternate;will-change:transform}
+body .wc-hero-inner>*{animation:wcFadeUp 1.1s cubic-bezier(.2,.7,.2,1) both}
+body .wc-hero-inner .wc-eyebrow{animation-delay:.15s}
+body .wc-hero-inner h1{animation-delay:.3s}
+body .wc-hero-inner .wc-hero-name{animation-delay:.15s}
+body .wc-hero-inner h1.wc-hero-title{animation-delay:.3s}
+body .wc-hero-inner .wc-hero-brokerage{animation-delay:.45s}
+body .wc-hero-inner .wc-lede{animation-delay:.5s}
+body .wc-page-hero .wc-bg{animation:wcKenBurns 30s ease-in-out infinite alternate}
+body .wc-page-hero-inner>*{animation:wcFadeUp 1.1s cubic-bezier(.2,.7,.2,1) both}
+body .wc-page-hero-inner>*:nth-child(2){animation-delay:.15s}
+body .wc-page-hero-inner>*:nth-child(3){animation-delay:.3s}
+body .wc-page-hero-inner>*:nth-child(4){animation-delay:.45s}
+html.wc-motion body .wc-reveal{opacity:0;transform:translate3d(0,26px,0);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+html.wc-motion body .wc-reveal.wc-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  body .wc-hero-copy + .position-relative .banner-carousel img,body .wc-page-hero .wc-bg,body .wc-hero-inner>*,body .wc-page-hero-inner>*{animation:none!important}
+  html.wc-motion body .wc-reveal{opacity:1!important;transform:none!important;transition:none!important}
+  body .wc-card,body #communities5 .comm img{transition:none!important}
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:991px){
+  body .wc-trust-row{grid-template-columns:1fr 1fr}
+  body .wc-trust-item:nth-child(3){border-left:0}
+  body .wc-trust-item{border-top:1px solid rgba(247,244,238,.12)}
+  body .wc-cards,body .wc-hood-grid{grid-template-columns:1fr 1fr}
+  body .wc-story-grid,body .wc-feature,body .wc-two-col{grid-template-columns:1fr;gap:40px}
+  body .wc-feature-flip img{order:0}
+  body .wc-facts{grid-template-columns:1fr 1fr}
+  body .wc-fact:nth-child(3){border-left:0;padding-left:0}
+}
+@media (max-width:767px){
+  body .wc-wrap{padding:0 22px}
+  body .wc-intro,body .wc-services,body .wc-story,body .wc-cta{padding:76px 0}
+  body .wc-cards,body .wc-hood-grid{grid-template-columns:1fr}
+  body .wc-hood:last-child:nth-child(3n+2){grid-column:auto}
+  body .wc-trust-row{grid-template-columns:1fr}
+  body .wc-trust-item{border-left:0;padding:22px 22px}
+  body .wc-hero-inner{top:150px;padding:0 22px}
+  body .wc-hero-inner .wc-lede{font-size:16px}
+  body .wc-hero-inner h1.wc-hero-title{font-size:clamp(20px,5.6vw,24px);margin-bottom:10px}
+  body .wc-hero-inner .wc-hero-brokerage{margin-bottom:16px}
+  /* mobile: image + headline on top, search panel sits below the image */
+  body .wc-hero-copy + .position-relative .banner-carousel img{height:600px!important}
+  body .wc-hero-copy + .position-relative .slider-form{position:relative!important;bottom:auto!important;z-index:5!important;background:var(--wc-ink);padding:0 0 26px}
+  body .wc-hero-copy + .position-relative .search-banner{box-shadow:none;margin-top:-40px;padding:22px 18px 18px!important}
+  body .wc-hero-copy + .position-relative .search-banner>.container{padding-left:0;padding-right:0}
+  body .comm-content-top .wc-page-hero{min-height:560px}
+  body .wc-page-hero-inner{padding:0 22px 56px}
+  body .wc-facts{grid-template-columns:1fr;padding:0 22px}
+  body .wc-fact{border-left:0;padding:20px 0;border-top:1px solid rgba(247,244,238,.12)}
+  body .wc-fact:first-child{border-top:0}
+  body .wc-feature{margin-bottom:56px}
+  body .wc-feature img{height:260px}
+  body .wc-actions .wc-btn{width:100%;text-align:center}
+  body .wc-bby-intro{padding:56px 0 10px}
+}
+
+/* ---------- v3: phones (<=600px) hero display name ----------
+   The name wraps into a balanced stack, each part a block span:
+     Wah Chan:
+     Personal Real
+     Estate Corporation      <- "Estate Corporation" is kept together by .wc-nb
+   About 36px at 390px wide, clearly larger than the italic H1 (24px). No overflow. */
+@media (max-width:600px){
+  body .wc-hero-inner{top:140px;padding-left:16px;padding-right:16px}
+  body .wc-hero-inner .wc-hero-name{font-size:clamp(30px,9.2vw,40px);line-height:1.04;margin-bottom:14px}
+  body .wc-hero-inner .wc-hero-name .wc-nb{display:inline-block;white-space:nowrap}
+}
+
+</style>
+<style>/* cp1252-safe star glyphs: the editor save turns the literal star characters into question marks */
+body .wc-stars{font-size:0!important}
+body .wc-stars::before{content:"\2605\2605\2605\2605\2605";font-size:15px}
+</style>
+
+				
+				
+<style>.slider-form {position: absolute;bottom: 15%;left: 0;width: 100%;z-index: 10;}.search-banner {background: rgba(249, 249, 249, .9);padding: 20px;text-align: left;border-radius: 7px;}.search-banner input, .search-banner select {width: 100%;padding: 10px;background: transparent;border: 1px solid #888;height: 40px;padding: 5px 10px;}.search-banner label {display: inline-block;margin-bottom: 10px;}.search-banner .full-70 {min-height: 0;}.search-banner .button {float: right;margin-top: 10px;padding: 5px 15px;border: none;color: #fff;cursor: pointer;position: static;right: 0;font-size: 16px;}#searchDetails {border-top-left-radius: 5px;border-bottom-left-radius: 5px;}#searchDetails {border-top-left-radius: 5px;border-bottom-left-radius: 5px;}#priceRangeTo {border-top-right-radius: 5px;border-bottom-right-radius: 5px;}.auto-complete-list {width: 70%;position: absolute;z-index: 999;top: 62px;background: #fff;padding: 1.5% 0;display: none;max-height: 300px;overflow-y: auto;}.auto-complete-list .section-group {padding: 5px 0;border-bottom: 1px solid #f4f4f4;float: left;width: 100%;}.auto-complete-list .section-group:hover {background: #f4f4f4;}.auto-complete-list .section {float: left;width: 90%;padding: 0 0 5px 2%;border-bottom: 1px solid #f4f4f4;margin: 0 0 10px;}.auto-complete-list .list {width: 90%;float: left;margin: 0 0 0 2%;}.auto-complete-list .list ul {list-style-type: none;padding: 0px;}.auto-complete-list a {width: 100%;padding: 0.5%;float: left;color: #333;display: block;}.auto-complete-list a:hover, .auto-complete-list a.hover {color: #fff;background: #1a1a1a;}.auto-complete-list .section strong {line-height: 22px;color: #999;}.auto-complete-list {width: 70%;position: absolute;z-index: 999;top: 62px;background: #fff;padding: 1.5% 0;display: none;max-height: 300px;overflow-y: auto;}.auto-complete-list .section-group {padding: 5px 0;border-bottom: 1px solid #f4f4f4;float: left;width: 100%;}.auto-complete-list .section-group:hover {background: #f4f4f4;}.auto-complete-list .section {float: left;width: 90%;padding: 0 0 5px 2%;border-bottom: 1px solid #f4f4f4;margin: 0 0 10px;}.auto-complete-list .list {width: 90%;float: left;margin: 0 0 0 2%;}.auto-complete-list .list ul {list-style-type: none;padding: 0px;}.auto-complete-list a {width: 100%;padding: 0.5%;float: left;color: #333;display: block;}.auto-complete-list a:hover, .auto-complete-list a.hover {color: #fff;background: #1a1a1a;}.auto-complete-list .section strong {line-height: 22px;color: #999;}.autoc_big a {background: none !important;color: #000 !important;width: 100% !important;border: none !important;padding: 0 !important;}.autoCompleteList-con {position: relative;}.autoCompleteList-con .autoCompleteList > div:not(.section):not(.list) {display: none;}.autoCompleteList-con .autoc_big {width: 100%;position: relative;left: 0;top: 100%;}.autoCompleteList-con .autoc_big #searchajaxdiv {width: 100%;position: absolute;z-index: 100;top: 100%;background: #f4f4f4;background: rgba(255, 255, 255, 0.95);border: 1px solid #ccc;padding: 4%;-moz-box-shadow: 0 10px 10px rgba(0, 0, 0, 0.4);-webkit-box-shadow: 0 10px 10px rgba(0, 0, 0, 0.4);box-shadow: 0 10px 10px rgba(0, 0, 0, 0.4);}.autoCompleteList-con .autoCompleteList .section {float: left;width: 100%;margin: 0 0 10px;padding: 0 0 5px;font-size: 10px;text-transform: uppercase;font-weight: bold !important;border-bottom: 1px solid #ccc;color: #314866;}.autoCompleteList-con .autoCompleteList .list {float: left;width: 100%;margin: 0 0 15px;}.autoCompleteList-con .autoCompleteList .list li * {-webkit-transition: all 200ms ease-in-out;-moz-transition: all 200ms ease-in-out;-o-transition: all 200ms ease-in-out;transition: all 200ms ease-in-out;}.autoCompleteList-con .autoCompleteList .list ul, .autoCompleteList-con .autoCompleteList .list ul li {float: left;width: 100%;}.autoCompleteList-con .autoCompleteList .list ul li a {color: #333;font-size: 20px;line-height: 32px;display: block;position: relative;}.autoCompleteList-con .autoCompleteList .list ul li a:hover {background: #bddfff;padding: 0 0 0 15px;}.autoCompleteList-con .autoCompleteList .list ul li a:hover:after {content: "\f18e";position: absolute;right: 10px;display: inline-block;font-family: FontAwesome;font-style: normal;line-height: 1;-webkit-font-smoothing: antialiased;-moz-osx-font-smoothing: grayscale;top: 6px;font-size: 20px;color: #000000;font-weight: normal;}.autoCompleteList-con .autoCompleteList .list ul li a strong {color: #000000;}</style>
+
+<style>
+	 @media(max-width:1199px){
+	 	 .slider-form{
+	 		 position: relative;
+	 	 }
+	 }
+</style>
+
+<style>
+    @media(min-width:1200px){
+        #menu2 .dropdown-toggle.mobile {
+            display: none;
+        }
+        #menu2 .nav-item.dropdown:hover .dropdown-menu {
+            display: block;
+        }
+    }
+    @media(max-width:1199px){
+        #menu2 .nav-item.dropdown{
+            position: relative;
+        }
+        #menu2 .nav-item.dropdown a + span.dropdown-toggle.mobile{
+            display: flex;
+            position: absolute;
+            right: 0;
+            top: 0;
+            height: 43px;
+            width: 50px;
+			 background: #000;
+			 justify-content: center;
+			 align-items: center;
+        }
+		 #menu2 .navbar-nav .dropdown-toggle::after{
+			 margin: 0;
+        }
+    }
+</style>
+
+<style type="text/css">
+#menu2.nav-cont {position: relative;z-index: 1000;background: var(--primaryDark);}
+#menu2.nav-cont.sticky {position: fixed;width: 100%;top: 0;left: 0;transition: .3s ease-in;}
+#menu2 .open-menu {color: var(--primaryDark);}
+#menu2 .navbar-brand {width: 166px !important;position: absolute;top: -70px !important;}
+#menu2 .navbar-nav .nav-link {color: #fff;text-transform: uppercase;font-size: 18px;}
+#menu2 .navbar-nav .dropdown-toggle::after {color: var(--secondaryLight)}
+#menu2 .top-bar-cust {text-align: right;color: #fff;text-transform: uppercase;padding: 20px 40px;font-size: 18px;}
+#menu2 .social-block {display: inline-block;}
+#menu2 .top-bar-cust a {color: #fff;text-transform: none;}
+#menu2 .social-block a {color: #fff;margin: 0 3px;font-size: 20px;vertical-align: middle;}
+#menu2 .top-bar-cust:after {content: '';position: absolute;bottom: 0;left: 0;right: 40px;height: 1px;background: -webkit-gradient(linear, right top, left top, from(#FFFFFF), color-stop(50%, #FFFFFF), to(#000000));background: -webkit-linear-gradient(right, #FFFFFF 0%, #FFFFFF 50%, #000000 100%);background: -o-linear-gradient(right, #FFFFFF 0%, #FFFFFF 50%, #000000 100%);background: linear-gradient(270deg, #FFFFFF 0%, #FFFFFF 50%, #000000 100%);}
+#menu2 .navbar-expand-xl>.container-fluid {padding: 0;}
+#menu2 .mobile {display: none;}
+#menu2 .dropdown-item:focus, #menu2 .dropdown-item:hover {color: #ffffff;text-decoration: none;background-color: var(--secondaryLight);}
+#menu2 .dropdown-toggle.mobile {display: none;}
+#menu2 .dropdown-item {font-weight: 300;}
+@media(min-width:1200px){
+    #menu2 .top-bar-cust span:not(:last-child){ display: inline-block;padding-right: 10px;margin-right: 10px;position: relative;}
+    #menu2 .top-bar-cust span:not(:last-child):after{content: '|';position: absolute;right: -2px;}
+}
+@media (max-width: 1199px) {
+    #menu2 .collapse:not(.show) {display: block;}
+    #menu2 .mobile {display: block;}
+    #menu2 .top-bar-cust:not(.in-menu) {display: none;}
+    #menu2 .navbar-brand {position: static;}
+    #menu2 .navbar-collapse {position: fixed;top: 0px;right: -330px;background: #fff;padding: 20px 40px;height: 100%;width: 330px;-webkit-transition: .5s ease-in-out;-o-transition: .5s ease-in-out;transition: .5s ease-in-out;z-index: 10000;}
+    #menu2 .dropdown-toggle::after {float: right;margin-top: 9px;}
+    #menu2 .navbar-nav .nav-link {color: var(--primaryDark);}
+    #menu2 .navbar-nav .dropdown-menu {border: none;}
+    #menu2 .dropdown-item {padding: .25rem 0.5rem;}
+    #menu2 .close-menu {padding: 23px 0;}
+    #menu2 .navbar-toggler, #menu2 .navbar-toggler:active, #menu2 .navbar-toggler:focus {outline: none;-webkit-box-shadow: none;box-shadow: none;}
+    #menu2 .top-bar-cust.in-menu {padding: 20px 0;color: var(--primaryDark);font-size: 14px;position: relative;bottom: 0;left: 0;right: 0;text-align: left;}
+    #menu2 .top-bar-cust a {color: var(--primaryDark);}
+    #menu2 .top-bar-cust.in-menu .social-block a {color: var(--primaryDark);}
+    #menu2 .top-bar-cust.in-menu span {display: block;margin-bottom: 5px;}
+    #menu2 .navbar-collapse.collapse .top-bar-cust.in-menu {opacity: 0;-webkit-transition: 1s ease-in-out;-o-transition: 1s ease-in-out;transition: 1s ease-in-out;}
+    #menu2 .navbar-collapse.collapse.show .top-bar-cust.in-menu {opacity: 1;-webkit-transition: 1s ease-in-out;-o-transition: 1s ease-in-out;transition: 1s ease-in-out;}
+    #menu2 .menu-opened {right: 0;-webkit-transition: .5s ease-in-out;-o-transition: .5s ease-in-out;transition: .5s ease-in-out;}
+    #menu2 .open-menu {color: #fff;}
+}
+@media(max-width: 575px) {
+    #menu2.nav-cont {position: relative;}
+    #menu2 .navbar {padding: 10px 0;}
+    #menu2 .navbar-brand {width: 100px;}
+    #menu2 .navbar-toggler:not(.close-menu) {padding: 0;}
+}
+</style>
+
+<style type="text/css">
+	.footer-logo2 {float:left;}
+</style>
+
+				<link rel="stylesheet" href="/Themes/Responsive/css/custom.css">
+
+    <link rel="stylesheet" href="/images/ThemeSpecific/Responsive/css/board_compliance.css"></head>
+    
+    <body>
+
+        <!--[if lt IE 7]>
+            <p class="chromeframe">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> or <a href="https://www.google.com/chromeframe/?redirect=true">activate Google Chrome Frame</a> to improve your experience.</p>
+        <![endif]-->
+        
+        
+        
+<div class="nav-cont" id="menu2">
+    <div class="wrapper clearfix">
+        <div class="row">
+            <div class="col-sm-8 ml-auto top-bar-cust">
+                <span><a href="/cdn-cgi/l/email-protection#afe6c1dedac6ddcaeff8cec7ecc7cec181ccce">EMAIL: <span class="__cf_email__" data-cfemail="d198bfa0a4b8a3b49186b0b992b9b0bfffb2b0">[email&#160;protected]</span></a></span><span><a href="tel:778.770.5302">PHONE: 778.770.5302</a></span>
+    				
+            </div>
+        </div>
+        <nav class="navbar navbar-expand-xl">
+			 <div class="container-fluid">
+ <a class="navbar-brand" href='/'><img  src='https://www.wahchan.ca/userfiles/images/SkylineLogo-NEW.png' alt='Sellers'></a>
+
+            <button class="navbar-toggler open-menu" type="button" data-toggle="collapse" data-target="#navbarNavDropdown" aria-controls="navbarNavDropdown"
+                aria-expanded="false" aria-label="Toggle navigation">
+                <i class="ti-menu"></i> <span>MENU</span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <button class="navbar-toggler ml-auto mobile close-menu" type="button" data-toggle="collapse" data-target="#navbarNavDropdown" aria-controls="navbarNavDropdown"
+                aria-expanded="false" aria-label="Toggle navigation">
+                <i class="ti-close"></i> CLOSE
+            </button>
+               <ul class="navbar-nav ml-auto">
+<li class="nav-item"><a class="nav-link" href="/"  >Home</a></li>
+<li class="nav-item dropdown"><a class="nav-link" href="/communities/" >Communities</a><span data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" id="navbarDropdownMenuLink" class="dropdown-toggle mobile"></span>
+<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink"><a class="dropdown-item" href="/communities/Burnaby/" >Burnaby</a>
+<a class="dropdown-item" href="/communities/East-Vancouver/" >East Vancouver</a>
+<a class="dropdown-item" href="/communities/Langley/" >Langley</a>
+<a class="dropdown-item" href="/communities/North-Vancouver/" >North Vancouver</a>
+<a class="dropdown-item" href="/communities/west-vancouver/" >West Vancouver</a>
+<a class="dropdown-item" href="/communities/Vancouver/" >Vancouver</a>
+<a class="dropdown-item" href="/map-search/" >Map Search</a>
+</div>
+</li>
+<li class="nav-item dropdown"><a class="nav-link" href="/sellers/" >Sellers</a><span data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" id="navbarDropdownMenuLink" class="dropdown-toggle mobile"></span>
+<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink"><a class="dropdown-item" href="/buyers/sellers-guide/" >Seller's Guide</a>
+<a class="dropdown-item" href="/images/landing/streetmatch/index.asp" >Street Match</a>
+<a class="dropdown-item" href="/images/landing/homeworth/index.asp" >Home Worth</a>
+</div>
+</li>
+<li class="nav-item dropdown"><a class="nav-link" href="/index.asp?PageAction=searchresult&SortOrder=lowest&searchDetails=&type2=any&bedrooms=any&bathrooms=any&pricerangefrom=0&pricerangeto=0&sale_lease=Sale&garages=any&kitchens=0&pool=any" target='_blank'>Buyers</a><span data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" id="navbarDropdownMenuLink" class="dropdown-toggle mobile"></span>
+<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink"><a class="dropdown-item" href="/buyers/buyers-guide/" >Buyer's Guide</a>
+<a class="dropdown-item" href="/images/landing/buyer_1.1/index.asp" >New Listing Alerts</a>
+</div>
+</li>
+<li class="nav-item"><a class="nav-link" href="/buyers/calculators/"  >Home Purchase Calculators</a></li>
+<li class="nav-item dropdown"><a class="nav-link" href="/contact/" >Contact Me</a><span data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" id="navbarDropdownMenuLink" class="dropdown-toggle mobile"></span>
+<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink"><a class="dropdown-item" href="/about/about-me/" >About Me</a>
+</div>
+</li>
+</ul>
+
+				<div class="top-bar-cust in-menu mobile">
+                    <span><a href="/cdn-cgi/l/email-protection#10597e6165796275504771785378717e3e7371">EMAIL: <span class="__cf_email__" data-cfemail="6a23041b1f03180f2a3d0b0229020b0444090b">[email&#160;protected]</span></a></span><span><a href="tel:778.770.5302">PHONE: 778.770.5302</a></span>
+    				
+				</div>
+            </div>
+            </div>
+        </nav>
+    </div>
+</div>
+
+
+<header class="header-con clearfix margin-b-30"></header>
+<div class="container clearfix margin-b-30"><ul class="wrapper crumbs"><li class="first"><a href="/" class="crumb first">Home</a></li><li class="current"><h1 class='crumb last'>Sellers</h1></li></ul></div>
+		
+		
+
+        <div class="wrapper clearfix">
+            <article class="full-100 main clearfix content">
+<!-- wahchan.ca seller home-evaluation flow (DRAFT, not live). Address first, then contact details, then property questions.
+     Paste in CKEditor Source mode in the /sellers/ content region, replacing the old "Quick Home Market Evaluation" postal-code block.
+     Do not publish until Wah says go AND the lead endpoint (data-endpoint) is live and allows https://www.wahchan.ca (see NOTES.md).
+     ASCII and HTML entities only. No [Widget(...)] tags are used or touched. -->
+<style>
+body .wc-eval{--ev-ink:#0f1e2e;--ev-char:#2a2f36;--ev-muted:#6b7178;--ev-paper:#f7f4ee;--ev-line:#e2dacd;--ev-gold:#a8865a;--ev-gold2:#8c6d45;--ev-err:#9b2c1d;--ev-serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--ev-sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;width:100vw;margin:0 0 56px calc(50% - 50vw);background:var(--ev-paper);color:var(--ev-char);font-family:var(--ev-sans);box-sizing:border-box;text-align:left;position:relative}
+body .wc-eval *,body .wc-eval *:before,body .wc-eval *:after{box-sizing:border-box}
+body .wc-eval .ev-band{background:var(--ev-ink);color:#fff;text-align:center;padding:68px 24px 132px}
+body .wc-eval .ev-kicker{font-family:var(--ev-sans);font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--ev-gold);margin:0 0 14px}
+body .wc-eval h1.ev-title{font-family:var(--ev-serif);font-weight:500;color:#fff;font-size:clamp(34px,4.2vw,56px);line-height:1.08;margin:0 0 18px;text-transform:none;letter-spacing:.005em}
+body .wc-eval .ev-lede{font-family:var(--ev-sans);font-size:17px;line-height:1.7;color:#e6e1d8;margin:0 auto;max-width:680px}
+body .wc-eval .ev-card{position:relative;max-width:760px;margin:-92px auto 0;background:#fff;border:1px solid var(--ev-line);box-shadow:0 18px 50px rgba(15,30,46,.14);padding:34px 40px 30px}
+body .wc-eval .ev-preview{background:#fff4d6;border:1px solid #e0c46c;color:#5c4a05;font-size:13px;line-height:1.5;padding:9px 12px;margin:0 0 18px}
+body .wc-eval .ev-steps{list-style:none;display:flex;gap:8px;margin:0 0 22px;padding:0;flex-wrap:wrap}
+body .wc-eval .ev-steps li{list-style:none;margin:0;padding:6px 14px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:var(--ev-paper);color:var(--ev-muted);border:1px solid var(--ev-line)}
+body .wc-eval .ev-steps li.is-on{background:var(--ev-ink);border-color:var(--ev-ink);color:#fff}
+body .wc-eval .ev-steps li.is-done{color:var(--ev-gold2);border-color:var(--ev-gold)}
+body .wc-eval h3.ev-h{font-family:var(--ev-serif);font-weight:500;color:var(--ev-ink);font-size:30px;line-height:1.15;margin:0 0 6px;text-transform:none;outline:none}
+body .wc-eval .ev-sub{font-size:15px;line-height:1.6;color:var(--ev-muted);margin:0 0 20px}
+body .wc-eval .ev-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+body .wc-eval .ev-row.ev-row-addr{grid-template-columns:1fr 140px}
+body .wc-eval .ev-field{margin:0 0 16px;position:relative}
+body .wc-eval label.ev-label,body .wc-eval .ev-legend{display:block;font-family:var(--ev-sans);font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--ev-ink);margin:0 0 6px;padding:0;float:none;width:auto;text-transform:none}
+body .wc-eval .ev-opt{font-weight:400;color:var(--ev-muted)}
+body .wc-eval input.ev-in,body .wc-eval select.ev-in{display:block;width:100%;height:50px;margin:0;padding:0 14px;font-family:var(--ev-sans);font-size:16px;color:var(--ev-char);background:#fff;border:1px solid #cfc6b6;border-radius:0;box-shadow:none;appearance:none;-webkit-appearance:none}
+body .wc-eval select.ev-in{background-image:linear-gradient(45deg,transparent 50%,#6b7178 50%),linear-gradient(135deg,#6b7178 50%,transparent 50%);background-position:calc(100% - 20px) 22px,calc(100% - 15px) 22px;background-size:5px 5px,5px 5px;background-repeat:no-repeat;padding-right:36px}
+body .wc-eval input.ev-in:focus,body .wc-eval select.ev-in:focus{outline:2px solid var(--ev-gold);outline-offset:0;border-color:var(--ev-gold)}
+body .wc-eval .ev-bad{border-color:var(--ev-err)!important}
+body .wc-eval .ev-err{color:var(--ev-err);font-size:13px;line-height:1.4;margin:5px 0 0}
+body .wc-eval .ev-alert{background:#fbeeea;border:1px solid #e3b4a8;color:var(--ev-err);font-size:14px;line-height:1.5;padding:10px 12px;margin:0 0 16px}
+body .wc-eval .ev-hint{font-size:13px;line-height:1.5;color:var(--ev-muted);margin:6px 0 0}
+body .wc-eval ul.ev-sugg{position:absolute;z-index:20;left:0;right:0;top:100%;margin:2px 0 0;padding:0;list-style:none;background:#fff;border:1px solid #cfc6b6;box-shadow:0 10px 24px rgba(15,30,46,.15);max-height:260px;overflow:auto}
+body .wc-eval ul.ev-sugg li{list-style:none;margin:0;padding:10px 14px;font-size:15px;line-height:1.35;color:var(--ev-char);cursor:pointer;border-bottom:1px solid #f0ebe0}
+body .wc-eval ul.ev-sugg li:last-child{border-bottom:0}
+body .wc-eval ul.ev-sugg li[aria-selected=true],body .wc-eval ul.ev-sugg li:hover{background:var(--ev-paper)}
+body .wc-eval button.ev-btn{display:block;width:100%;margin:6px 0 0;padding:17px 20px;font-family:var(--ev-sans);font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:var(--ev-gold);border:1px solid var(--ev-gold);border-radius:0;cursor:pointer;height:auto;line-height:1.2;text-shadow:none;box-shadow:none;transition:background .3s ease}
+body .wc-eval button.ev-btn:hover,body .wc-eval button.ev-btn:focus-visible{background:var(--ev-gold2);border-color:var(--ev-gold2)}
+body .wc-eval button.ev-btn[disabled]{opacity:.65;cursor:wait}
+body .wc-eval button.ev-link{background:none;border:0;padding:0;margin:0;color:var(--ev-gold2);text-decoration:underline;font:inherit;font-size:14px;cursor:pointer;width:auto;height:auto;letter-spacing:0;text-transform:none}
+body .wc-eval .ev-addr{background:var(--ev-paper);border:1px solid var(--ev-line);padding:10px 14px;font-size:15px;color:var(--ev-ink);margin:0 0 18px}
+body .wc-eval fieldset.ev-set{border:0;margin:0 0 18px;padding:0;min-width:0}
+body .wc-eval .ev-chips{display:flex;flex-wrap:wrap;gap:8px}
+body .wc-eval button.ev-chip{width:auto;height:auto;margin:0;padding:9px 14px;font-family:var(--ev-sans);font-size:14px;line-height:1.2;letter-spacing:0;text-transform:none;font-weight:400;color:var(--ev-char);background:#fff;border:1px solid #cfc6b6;border-radius:999px;cursor:pointer;box-shadow:none}
+body .wc-eval button.ev-chip[aria-pressed=true]{background:var(--ev-ink);border-color:var(--ev-ink);color:#fff}
+body .wc-eval button.ev-chip:focus-visible{outline:2px solid var(--ev-gold);outline-offset:2px}
+body .wc-eval label.ev-consent{display:flex;gap:12px;align-items:flex-start;background:var(--ev-paper);border:1px solid var(--ev-line);padding:12px 14px;font-size:14px;line-height:1.55;color:var(--ev-char);font-weight:400;margin:0}
+body .wc-eval label.ev-consent input{flex:0 0 auto;width:20px;height:20px;margin:3px 0 0;accent-color:var(--ev-gold2)}
+body .wc-eval .ev-fine{font-size:12.5px;line-height:1.55;color:var(--ev-muted);margin:14px 0 0}
+body .wc-eval .ev-fine a,body .wc-eval .ev-contact a,body .wc-eval .ev-done a.ev-plain{color:var(--ev-gold2)!important;text-decoration:underline!important}
+body .wc-eval .ev-contact{max-width:760px;margin:22px auto 0;padding:0 24px 56px;text-align:center;font-size:15px;line-height:1.7;color:var(--ev-muted)}
+body .wc-eval .ev-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+body .wc-eval .ev-done p{font-size:16px;line-height:1.7;color:var(--ev-char);margin:0 0 14px}
+body .wc-eval .ev-done ol{margin:0 0 18px 20px;padding:0;font-size:15px;line-height:1.7}
+body .wc-eval .ev-done ol li{list-style:decimal;margin:0 0 4px}
+body .wc-eval .ev-actions{display:flex;gap:12px;flex-wrap:wrap}
+body .wc-eval .ev-actions a{display:inline-block;padding:15px 24px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none!important;border:1px solid var(--ev-gold);color:var(--ev-gold2)!important}
+body .wc-eval .ev-actions a.ev-primary{background:var(--ev-gold);color:#fff!important}
+@media (max-width:767px){
+ body .wc-eval{margin-bottom:40px}
+ body .wc-eval .ev-band{padding:48px 20px 112px}
+ body .wc-eval .ev-lede{font-size:16px}
+ body .wc-eval .ev-card{margin:-84px 12px 0;padding:24px 18px 22px}
+ body .wc-eval .ev-row,body .wc-eval .ev-row.ev-row-addr{grid-template-columns:1fr;gap:0}
+ body .wc-eval h3.ev-h{font-size:26px}
+ body .wc-eval .ev-steps li{padding:5px 10px;font-size:11px}
+ body .wc-eval .ev-contact{padding:0 20px 40px}
+}
+@media (prefers-reduced-motion:reduce){body .wc-eval *{transition:none!important}}
+</style>
+<section class="wc-eval" id="wc-eval" aria-labelledby="wc-eval-title" data-mode="preview" data-endpoint="" data-autocomplete="photon" data-maps-key="">
+  <div class="ev-band">
+    <p class="ev-kicker">For sellers</p>
+    <h1 class="ev-title" id="wc-eval-title">What's your home worth?</h1>
+    <p class="ev-lede">Tell Wah where the home is and how to reach you. He will review recent sales and prepare a personal home evaluation, then walk you through the numbers, with no obligation to list.</p>
+  </div>
+  <div class="ev-card" id="ev-card">
+    <div id="ev-preview-note"></div>
+    <ol class="ev-steps" aria-label="Progress">
+      <li id="ev-s1" class="is-on">1 Address</li>
+      <li id="ev-s2">2 Your details</li>
+      <li id="ev-s3">3 About the home</li>
+    </ol>
+    <div id="ev-alert" role="alert"></div>
+
+    <form id="ev-f1" novalidate autocomplete="off">
+      <h3 class="ev-h" tabindex="-1">Where is the home?</h3>
+      <p class="ev-sub">Start typing the street address and pick a suggestion, or type it in yourself.</p>
+      <div class="ev-field">
+        <label class="ev-label" for="ev-street">Street address</label>
+        <input class="ev-in" id="ev-street" name="street-address" type="text" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="123 Example Street" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ev-sugg">
+        <ul class="ev-sugg" id="ev-sugg" role="listbox" hidden></ul>
+        <div class="ev-err" id="ev-street-err"></div>
+      </div>
+      <div class="ev-row ev-row-addr">
+        <div class="ev-field">
+          <label class="ev-label" for="ev-city">City</label>
+          <select class="ev-in" id="ev-city" name="city"></select>
+        </div>
+        <div class="ev-field">
+          <label class="ev-label" for="ev-unit">Unit <span class="ev-opt">(optional)</span></label>
+          <input class="ev-in" id="ev-unit" name="unit" type="text" maxlength="20" autocomplete="off">
+          <div class="ev-err" id="ev-unit-err"></div>
+        </div>
+      </div>
+      <div class="ev-hp" aria-hidden="true"><label>Company website<input type="text" id="ev-hp" name="company_website" tabindex="-1" autocomplete="off"></label></div>
+      <button class="ev-btn" type="submit" id="ev-b1">Continue</button>
+      <p class="ev-fine">Continuing saves the address only. Next you will add a way to reach you.</p>
+    </form>
+
+    <form id="ev-f2" novalidate hidden>
+      <h3 class="ev-h" tabindex="-1">How should Wah reach you?</h3>
+      <p class="ev-sub">Wah uses your contact details to send and talk through your home evaluation.</p>
+      <p class="ev-addr"><span id="ev-addr2"></span> <button type="button" class="ev-link" id="ev-edit">Edit</button></p>
+      <div class="ev-row">
+        <div class="ev-field"><label class="ev-label" for="ev-fn">First name</label><input class="ev-in" id="ev-fn" type="text" autocomplete="given-name"><div class="ev-err" id="ev-fn-err"></div></div>
+        <div class="ev-field"><label class="ev-label" for="ev-ln">Last name</label><input class="ev-in" id="ev-ln" type="text" autocomplete="family-name"><div class="ev-err" id="ev-ln-err"></div></div>
+      </div>
+      <div class="ev-field"><label class="ev-label" for="ev-em">Email</label><input class="ev-in" id="ev-em" type="email" autocomplete="email"><div class="ev-err" id="ev-em-err"></div></div>
+      <div class="ev-field"><label class="ev-label" for="ev-ph">Phone</label><input class="ev-in" id="ev-ph" type="tel" inputmode="tel" autocomplete="tel"><div class="ev-err" id="ev-ph-err"></div></div>
+      <div class="ev-field">
+        <label class="ev-consent"><input type="checkbox" id="ev-consent"><span id="ev-consent-text"></span></label>
+        <div class="ev-err" id="ev-consent-err"></div>
+      </div>
+      <button class="ev-btn" type="submit" id="ev-b2">Continue</button>
+      <p class="ev-fine">Wah Chan Personal Real Estate Corporation collects your address and contact details to prepare your home evaluation and follow up with you, under British Columbia's Personal Information Protection Act (PIPA). Questions, access or withdrawal of consent: <a href="mailto:Inquire@WahChan.ca">Inquire@WahChan.ca</a>. See the <a href="/other/privacy-policy/">privacy policy</a>.</p>
+    </form>
+
+    <form id="ev-f3" novalidate hidden>
+      <h3 class="ev-h" tabindex="-1">A little about the home</h3>
+      <p class="ev-sub">Your request is in. These questions are optional, and they help Wah choose the right comparable sales.</p>
+      <p class="ev-addr"><span id="ev-addr3"></span></p>
+      <div id="ev-groups"></div>
+      <fieldset class="ev-set"><legend class="ev-legend">Recent upgrades <span class="ev-opt">(optional)</span></legend><div class="ev-chips" id="ev-upg"></div><div class="ev-err" id="ev-upg-err"></div></fieldset>
+      <button class="ev-btn" type="submit" id="ev-b3">Send these details</button>
+      <p class="ev-fine"><button type="button" class="ev-link" id="ev-skip">Skip these questions</button></p>
+      <p class="ev-fine">A market opinion for discussion. Not an appraisal and not an instant estimate.</p>
+    </form>
+
+    <div id="ev-done" class="ev-done" hidden>
+      <h3 class="ev-h" tabindex="-1">Thank you. Wah has your request.</h3>
+      <p class="ev-addr" id="ev-addr4"></p>
+      <p>Wah will review recent sales for this address and area, and be in touch to share your personal home evaluation.</p>
+      <ol>
+        <li>He selects comparable sales for your street and property type.</li>
+        <li>He adjusts for the building, its condition and what you shared.</li>
+        <li>You can walk through the range on a short call or in person, or stop there.</li>
+      </ol>
+      <div class="ev-actions"><a class="ev-primary" href="tel:+17787705302">Call 778.770.5302</a><a href="mailto:Inquire@WahChan.ca">Email Inquire@WahChan.ca</a></div>
+    </div>
+    <noscript><p class="ev-alert">This form needs JavaScript. Please call <a href="tel:+17787705302">778.770.5302</a> or email <a href="mailto:Inquire@WahChan.ca">Inquire@WahChan.ca</a>.</p></noscript>
+  </div>
+  <p class="ev-contact">Prefer to talk it through? Call <a href="tel:+17787705302">778.770.5302</a> or email <a href="mailto:Inquire@WahChan.ca">Inquire@WahChan.ca</a><br>Wah Chan Personal Real Estate Corporation &middot; Skyline West Realty, 1269 Nanaimo Street, Vancouver, BC V5L 4T5</p>
+</section>
+<script>
+(function () {
+  var root = document.getElementById('wc-eval');
+  if (!root) { return; }
+  var MODE = root.getAttribute('data-mode') || 'live';
+  var ENDPOINT = (root.getAttribute('data-endpoint') || '').replace(/\/+$/, '');
+  var AC = root.getAttribute('data-autocomplete') || 'off';
+  var MAPSKEY = root.getAttribute('data-maps-key') || '';
+  var CITIES = ['Vancouver','Burnaby','Coquitlam','Richmond','Surrey','New Westminster','North Vancouver','West Vancouver','Port Moody','Port Coquitlam','Langley','Delta','White Rock','Maple Ridge','Pitt Meadows'];
+  var OPT = {
+    propertyType: ['Detached','Condo','Townhouse','Duplex / multiplex','Other'],
+    bedrooms: ['1','2','3','4','5+'],
+    bathrooms: ['1','2','3','4+'],
+    approxSqft: ['Under 800','800\u20131,200','1,200\u20131,800','1,800\u20132,500','2,500+'],
+    sellTimeline: ['ASAP','1\u20133 months','3\u20136 months','6\u201312 months','Just curious']
+  };
+  var LABEL = { propertyType: 'Property type', bedrooms: 'Bedrooms', bathrooms: 'Bathrooms', approxSqft: 'Approximate size', sellTimeline: 'When might you sell?' };
+  var UPGRADES = ['Kitchen','Bathrooms','Flooring','Roof / envelope','Suite / rental','None recently'];
+  /* Must match the consent sentence the lead system checks, word for word. */
+  var CONSENT = 'I agree to receive emails and text messages from Wah Chan Personal Real Estate Corporation at Skyline West Realty, 1269 Nanaimo Street, Vancouver, BC V5L 4T5 about my home valuation and related real estate services. I can unsubscribe at any time.';
+
+  function $(id) { return document.getElementById(id); }
+  var state = { id: null, place: null, choices: {}, upgrades: [], busy: false, contact: null };
+
+  /* ---------- setup ---------- */
+  var citySel = $('ev-city'), i;
+  for (i = 0; i < CITIES.length; i++) { var o = document.createElement('option'); o.value = CITIES[i]; o.textContent = CITIES[i]; citySel.appendChild(o); }
+  $('ev-consent-text').textContent = CONSENT;
+  if (MODE === 'preview') {
+    $('ev-preview-note').innerHTML = '<p class="ev-preview"><strong>PREVIEW ONLY.</strong> Nothing you type here is sent or saved, and no lead is created. On the live page the details go to Wah\'s seller lead system, tagged as coming from wahchan.ca.</p>';
+  }
+  function chipGroup(host, key, options, multi) {
+    var wrap = document.createElement('fieldset'); wrap.className = 'ev-set';
+    var lg = document.createElement('legend'); lg.className = 'ev-legend'; lg.innerHTML = LABEL[key] + ' <span class="ev-opt">(optional)</span>'; wrap.appendChild(lg);
+    var box = document.createElement('div'); box.className = 'ev-chips'; wrap.appendChild(box);
+    options.forEach(function (opt) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'ev-chip'; b.textContent = opt; b.setAttribute('aria-pressed', 'false');
+      b.onclick = function () {
+        var on = b.getAttribute('aria-pressed') === 'true';
+        var kids = box.children, k;
+        for (k = 0; k < kids.length; k++) { kids[k].setAttribute('aria-pressed', 'false'); }
+        if (on) { state.choices[key] = ''; } else { state.choices[key] = opt; b.setAttribute('aria-pressed', 'true'); }
+      };
+      box.appendChild(b);
+    });
+    host.appendChild(wrap);
+  }
+  Object.keys(OPT).forEach(function (k) { chipGroup($('ev-groups'), k, OPT[k]); });
+  UPGRADES.forEach(function (opt) {
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'ev-chip'; b.textContent = opt; b.setAttribute('aria-pressed', 'false');
+    b.onclick = function () {
+      var has = state.upgrades.indexOf(opt) > -1;
+      if (opt === 'None recently') { state.upgrades = has ? [] : ['None recently']; }
+      else {
+        state.upgrades = state.upgrades.filter(function (x) { return x !== 'None recently' && x !== opt; });
+        if (!has) { state.upgrades.push(opt); }
+      }
+      var kids = $('ev-upg').children, k;
+      for (k = 0; k < kids.length; k++) { kids[k].setAttribute('aria-pressed', state.upgrades.indexOf(kids[k].textContent) > -1 ? 'true' : 'false'); }
+    };
+    $('ev-upg').appendChild(b);
+  });
+
+  /* ---------- helpers ---------- */
+  function clearErrors() {
+    $('ev-alert').innerHTML = '';
+    var errs = root.querySelectorAll('.ev-err'), k;
+    for (k = 0; k < errs.length; k++) { errs[k].textContent = ''; }
+    var bad = root.querySelectorAll('.ev-bad');
+    for (k = 0; k < bad.length; k++) { bad[k].className = bad[k].className.replace(' ev-bad', ''); }
+  }
+  function fieldErr(inputId, errId, msg) {
+    $(errId).textContent = msg;
+    var el = $(inputId); if (el && el.className.indexOf('ev-bad') < 0) { el.className += ' ev-bad'; }
+  }
+  function alertMsg(msg) { var d = document.createElement('p'); d.className = 'ev-alert'; d.textContent = msg; $('ev-alert').innerHTML = ''; $('ev-alert').appendChild(d); }
+  function show(step) {
+    ['ev-f1','ev-f2','ev-f3','ev-done'].forEach(function (id) { $(id).hidden = true; });
+    var map = { 1: 'ev-f1', 2: 'ev-f2', 3: 'ev-f3', 4: 'ev-done' };
+    $(map[step]).hidden = false;
+    ['ev-s1','ev-s2','ev-s3'].forEach(function (id, n) {
+      $(id).className = (n + 1 === step) ? 'is-on' : ((n + 1 < step) ? 'is-done' : '');
+    });
+    var h = $(map[step]).querySelector('.ev-h'); if (h) { h.focus(); }
+  }
+  function addrText() {
+    var s = $('ev-street').value.replace(/^\s+|\s+$/g, ''), u = $('ev-unit').value.replace(/^\s+|\s+$/g, '');
+    return (u ? u + ' - ' : '') + s + ', ' + citySel.value;
+  }
+  function busy(btn, on, label) { state.busy = on; btn.disabled = on; if (label) { btn.textContent = label; } }
+  function digits(s) { return (s || '').replace(/\D/g, ''); }
+  function uuid() {
+    if (window.crypto && crypto.randomUUID) { return crypto.randomUUID(); }
+    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function (c) { var r = Math.random() * 16 | 0; return (c === 'x' ? r : (r & 3 | 8)).toString(16); });
+  }
+  function track() {
+    return { utm_source: 'wahchan.ca', utm_medium: 'referral', utm_campaign: 'seller-page', referrer: window.location.href };
+  }
+  function merge(a, b) { var k; for (k in b) { if (Object.prototype.hasOwnProperty.call(b, k)) { a[k] = b[k]; } } return a; }
+
+  /* ---------- lead API (VLA endpoints /api/leads/partial and /api/leads/complete) ---------- */
+  function post(path, body) {
+    if (MODE === 'preview') {
+      return new Promise(function (resolve) {
+        window.setTimeout(function () {
+          window.__evPreviewLog = (window.__evPreviewLog || []); window.__evPreviewLog.push({ path: path, body: body });
+          if (path.indexOf('partial') > -1) { resolve({ ok: true, status: 201, json: { ok: true, lead: { id: body.id || uuid() } } }); }
+          else { resolve({ ok: true, status: 200, json: { ok: true } }); }
+        }, 450);
+      });
+    }
+    return fetch(ENDPOINT + path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+      .then(function (r) { return r.json().catch(function () { return null; }).then(function (j) { return { ok: r.ok && j && j.ok, status: r.status, json: j }; }); });
+  }
+
+  /* ---------- step 1: address ---------- */
+  $('ev-f1').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (state.busy) { return; }
+    clearErrors();
+    var street = $('ev-street').value.replace(/^\s+|\s+$/g, '');
+    if (street.length < 5) { fieldErr('ev-street', 'ev-street-err', 'Enter the street address.'); return; }
+    var p = state.place || {};
+    var body = merge({
+      id: state.id, streetAddress: p.streetAddress || street, unit: $('ev-unit').value, city: citySel.value,
+      postalCode: p.postalCode || null, placeId: p.placeId || null, lat: typeof p.lat === 'number' ? p.lat : null, lng: typeof p.lng === 'number' ? p.lng : null,
+      formattedAddress: p.formattedAddress || null, landingPath: window.location.pathname, detectedCity: citySel.value, company_website: $('ev-hp').value
+    }, track());
+    busy($('ev-b1'), true, 'Saving the address...');
+    post('/api/leads/partial', body).then(function (res) {
+      if (!res.ok) {
+        var f = (res.json && res.json.fields) || {};
+        if (f.streetAddress) { fieldErr('ev-street', 'ev-street-err', f.streetAddress); }
+        if (f.unit) { fieldErr('ev-unit', 'ev-unit-err', f.unit); }
+        alertMsg((res.json && res.json.error) || 'We could not save the address. Please try again, or call 778.770.5302.');
+        return;
+      }
+      state.id = res.json.lead.id;
+      $('ev-addr2').textContent = addrText();
+      show(2);
+    }).catch(function () {
+      alertMsg('We could not reach the server. Check your connection and try again, or call 778.770.5302.');
+    }).then(function () { busy($('ev-b1'), false, 'Continue'); });
+  });
+
+  /* ---------- step 2: contact (saves the lead) ---------- */
+  $('ev-edit').onclick = function () { clearErrors(); show(1); $('ev-street').focus(); };
+  function completeBody(c) {
+    var b = merge({
+      id: state.id, firstName: c.fn, lastName: c.ln, email: c.em, phone: c.ph,
+      propertyType: state.choices.propertyType || '', bedrooms: state.choices.bedrooms || '', bathrooms: state.choices.bathrooms || '',
+      approxSqft: state.choices.approxSqft || '', sellTimeline: state.choices.sellTimeline || '', recentUpgrades: state.upgrades.join(', '),
+      caslConsent: true, caslConsentText: CONSENT, pageUrl: window.location.href, company_website: $('ev-hp').value
+    }, track());
+    return b;
+  }
+  function handleComplete(res, btn, label, onOk) {
+    if (!res.ok) {
+      var f = (res.json && res.json.fields) || {};
+      var map = { firstName: ['ev-fn', 'ev-fn-err'], lastName: ['ev-ln', 'ev-ln-err'], email: ['ev-em', 'ev-em-err'], phone: ['ev-ph', 'ev-ph-err'], caslConsent: ['ev-consent', 'ev-consent-err'] };
+      Object.keys(f).forEach(function (k) { if (map[k]) { fieldErr(map[k][0], map[k][1], f[k]); } });
+      if (f.recentUpgrades) { $('ev-upg-err').textContent = f.recentUpgrades; }
+      alertMsg((res.json && res.json.error) || 'We could not save your details. Please try again, or call 778.770.5302.');
+      if (res.status === 404) { show(1); }
+      return;
+    }
+    onOk();
+  }
+  $('ev-f2').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (state.busy) { return; }
+    clearErrors();
+    var c = { fn: $('ev-fn').value.replace(/^\s+|\s+$/g, ''), ln: $('ev-ln').value.replace(/^\s+|\s+$/g, ''), em: $('ev-em').value.replace(/^\s+|\s+$/g, ''), ph: $('ev-ph').value };
+    var bad = false;
+    if (!c.fn) { fieldErr('ev-fn', 'ev-fn-err', 'Enter a first name.'); bad = true; }
+    if (!c.ln) { fieldErr('ev-ln', 'ev-ln-err', 'Enter a last name.'); bad = true; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(c.em)) { fieldErr('ev-em', 'ev-em-err', 'Enter a valid email address.'); bad = true; }
+    var d = digits(c.ph);
+    if (!(d.length === 10 || (d.length === 11 && d.charAt(0) === '1'))) { fieldErr('ev-ph', 'ev-ph-err', 'Enter a 10-digit Canadian phone number.'); bad = true; }
+    if (!$('ev-consent').checked) { $('ev-consent-err').textContent = 'Check the box to give express consent. It is not pre-selected.'; bad = true; }
+    if (bad) { return; }
+    state.contact = c;
+    busy($('ev-b2'), true, 'Sending...');
+    post('/api/leads/complete', completeBody(c)).then(function (res) {
+      handleComplete(res, $('ev-b2'), 'Continue', function () { $('ev-addr3').textContent = addrText(); show(3); });
+    }).catch(function () {
+      alertMsg('We could not reach the server. Check your connection and try again, or call 778.770.5302.');
+    }).then(function () { busy($('ev-b2'), false, 'Continue'); });
+  });
+
+  /* ---------- step 3: property questions (updates the same lead) ---------- */
+  function finish() { $('ev-addr4').textContent = addrText(); show(4); }
+  $('ev-skip').onclick = function () { finish(); };
+  $('ev-f3').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (state.busy) { return; }
+    clearErrors();
+    busy($('ev-b3'), true, 'Sending...');
+    post('/api/leads/complete', completeBody(state.contact)).then(function (res) {
+      handleComplete(res, $('ev-b3'), 'Send these details', finish);
+    }).catch(function () {
+      alertMsg('We could not reach the server. Your request is already saved. You can skip these questions, or call 778.770.5302.');
+    }).then(function () { busy($('ev-b3'), false, 'Send these details'); });
+  });
+
+  /* ---------- address autocomplete ---------- */
+  function normalizeCity(v) {
+    if (!v) { return null; }
+    var s = String(v).toLowerCase(), k;
+    for (k = 0; k < CITIES.length; k++) { if (CITIES[k].toLowerCase() === s) { return CITIES[k]; } }
+    if (s.indexOf('city of ') === 0) { return normalizeCity(s.slice(8)); }
+    if (s.indexOf('district municipality of ') === 0) { return normalizeCity(s.slice(25)); }
+    if (s === 'langley township' || s === 'township of langley') { return 'Langley'; }
+    return null;
+  }
+  function applyPlace(p) {
+    state.place = p;
+    $('ev-street').value = p.streetAddress;
+    var c = normalizeCity(p.city); if (c) { citySel.value = c; }
+  }
+  $('ev-street').addEventListener('input', function () { state.place = null; });
+
+  function initPhoton() {
+    var input = $('ev-street'), list = $('ev-sugg'), timer = null, items = [], active = -1, seq = 0;
+    function close() { list.hidden = true; list.innerHTML = ''; items = []; active = -1; input.setAttribute('aria-expanded', 'false'); }
+    function paint() {
+      list.innerHTML = '';
+      items.forEach(function (it, n) {
+        var li = document.createElement('li'); li.setAttribute('role', 'option'); li.setAttribute('aria-selected', n === active ? 'true' : 'false'); li.textContent = it.formattedAddress;
+        li.onmousedown = function (ev) { ev.preventDefault(); pick(n); };
+        list.appendChild(li);
+      });
+      list.hidden = !items.length; input.setAttribute('aria-expanded', items.length ? 'true' : 'false');
+    }
+    function pick(n) { var it = items[n]; if (!it) { return; } applyPlace(it); close(); }
+    input.addEventListener('input', function () {
+      window.clearTimeout(timer);
+      var q = input.value.replace(/^\s+|\s+$/g, '');
+      if (q.length < 4) { close(); return; }
+      timer = window.setTimeout(function () {
+        var mine = ++seq;
+        fetch('https://photon.komoot.io/api/?lang=en&limit=6&lat=49.25&lon=-123.0&bbox=-123.35,49.0,-122.4,49.4&q=' + encodeURIComponent(q + ' ' + citySel.value))
+          .then(function (r) { return r.json(); })
+          .then(function (j) {
+            if (mine !== seq) { return; }
+            items = [];
+            (j.features || []).forEach(function (f) {
+              var pr = f.properties || {}; if (pr.countrycode !== 'CA') { return; }
+              var street = pr.street || (pr.osm_key === 'highway' ? pr.name : '');
+              if (!street) { return; }
+              var line = (pr.housenumber ? pr.housenumber + ' ' : '') + street;
+              var city = pr.city || pr.town || pr.locality || pr.district || '';
+              var postal = pr.postcode || '';
+              var co = f.geometry && f.geometry.coordinates;
+              items.push({ streetAddress: line, city: city, postalCode: postal, placeId: null, lat: co ? co[1] : null, lng: co ? co[0] : null, formattedAddress: line + (city ? ', ' + city : '') + ', BC' + (postal ? ' ' + postal : '') });
+            });
+            active = -1; paint();
+          }).catch(function () { close(); });
+      }, 280);
+    });
+    input.addEventListener('keydown', function (e) {
+      if (list.hidden) { return; }
+      if (e.key === 'ArrowDown') { active = Math.min(items.length - 1, active + 1); paint(); e.preventDefault(); }
+      else if (e.key === 'ArrowUp') { active = Math.max(0, active - 1); paint(); e.preventDefault(); }
+      else if (e.key === 'Enter' && active > -1) { pick(active); e.preventDefault(); }
+      else if (e.key === 'Escape') { close(); }
+    });
+    input.addEventListener('blur', function () { window.setTimeout(close, 150); });
+  }
+  function initGoogle() {
+    if (!/^[A-Za-z0-9_-]{20,}$/.test(MAPSKEY)) { return; }
+    function bind() {
+      var ac = new google.maps.places.Autocomplete($('ev-street'), { bounds: new google.maps.LatLngBounds({ lat: 49.0, lng: -123.35 }, { lat: 49.4, lng: -122.4 }), componentRestrictions: { country: 'ca' }, fields: ['address_components', 'formatted_address', 'geometry', 'place_id'], types: ['address'] });
+      ac.addListener('place_changed', function () {
+        var pl = ac.getPlace(), comp = function (t) { var a = pl.address_components || [], k; for (k = 0; k < a.length; k++) { if (a[k].types.indexOf(t) > -1) { return a[k].long_name; } } return ''; };
+        var street = [comp('street_number'), comp('route')].join(' ').replace(/^\s+|\s+$/g, '');
+        var loc = pl.geometry && pl.geometry.location;
+        applyPlace({ streetAddress: street || pl.formatted_address || '', city: comp('locality') || comp('postal_town') || comp('sublocality'), postalCode: comp('postal_code'), placeId: pl.place_id || null, lat: loc ? loc.lat() : null, lng: loc ? loc.lng() : null, formattedAddress: pl.formatted_address || street });
+      });
+    }
+    if (window.google && google.maps && google.maps.places) { bind(); return; }
+    var s = document.createElement('script'); s.async = true; s.src = 'https://maps.googleapis.com/maps/api/js?key=' + encodeURIComponent(MAPSKEY) + '&libraries=places&v=weekly'; s.onload = bind; document.head.appendChild(s);
+  }
+  if (AC === 'photon') { initPhoton(); } else if (AC === 'google') { initGoogle(); }
+})();
+</script>
+
+            </article>
+        </div>
+
+        
+<footer class="clearfix">
+       <div class="container clearfix modul-1">
+           <div class="wrapper clearfix padding-t-b-20">
+						<ul class="footer-social">
+							
+						</ul>
+           </div>
+       </div>
+       <div class="container clearfix modul-3">
+           <div class="wrapper clearfix padding-t-b-20">
+           	<p class="legal-text">
+             	Copyright 2026 All rights reserved. Disclaimer: This representation is based in whole or in part on data generated by the Chilliwack & District Real Estate Board, Fraser Valley Real Estate Board or Real Estate Board of Greater Vancouver which assumes no responsibility for its accuracy. Listing information last updated on 12/10/2026 at 3:44am MDT. The trademarks REALTOR&reg;, REALTORS&reg; and the REALTOR&reg; logo are controlled by The Canadian Real Estate Association (CREA) and identify real estate professionals who are members of CREA. The trademarks MLS&reg;, Multiple Listing Service&reg; and the associated logos are owned by The Canadian Real Estate Association (CREA) and identify the quality of services provided by real estate professionals who are members of CREA. Used under license.<br/><br/>* Monthly payment amount is based on a 20% downpayment, 4.34% mortgage annual interest rate, and the amortization period of 25 years. Please note that this calculation is for demonstration purposes only. We do not guarantee that all calculations are accurate. Always consult a professional financial advisor before making personal financial decisions. Please contact us for more details. 
+             </p>
+             <div itemscope itemtype="https://schema.org/RealEstateAgent"><ul class="copyright-links"><li class="copyright-co"><span itemprop="legalName">Wah Chan: Personal Real Estate Corporation</span> | Realtor & Property Manager | <span itemprop="branchOf">Skyline West Realty Independently Owned & Operated</span> | <span itemprop="telephone"></span> | <span itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">1269 Nanaimo Street, Vancouver, BC V5L 4T5</span></li><li>|</li><li><a href="/other/terms/">Terms of Use</a></li><li>|</li><li><a href="/other/privacy-policy/">Privacy Policy</a></li><li>|</li><li><a class="user-action fancybox iframe" href="/Themes/Responsive/pages/register.html" id="MainRegisterButton">Register</a></li><li>|</li><li><a class="user-action fancybox iframe" href="/Themes/Responsive/pages/login.html" id="MainLoginButton">Login</a></li></ul></div>
+           </div>
+       </div>
+   </footer>
+<footer class="clearfix">
+       <div class="container clearfix modul-4">
+           <div class="wrapper clearfix">
+               <p class="powered-text"><a href="https://www.agentlocator.ca/">Real Estate Webdesign</a> by AgentLocator.  -  <a href='http://www.agentlocator.ca/dmca-notice/' target='_blank'>DMCA Notice</a></p>
+               <a class="powered-logo" href="https://www.agentlocator.ca/"></a>
+           </div>
+       </div>
+</footer>
+
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.1/jquery.min.js"></script>
+        <script>window.jQuery || document.write('<script src="js/vendor/jquery-1.10.1.min.js"><\/script>')</script>
+        <script src="/Themes/Responsive/js/plugins.js"></script>
+        <script src="/Themes/Responsive/js/main.js"></script>
+		<script src="/Themes/Responsive/js/global.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"
+        integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
+        integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
+        crossorigin="anonymous"></script>
+		
+		
+<script type="text/javascript" src="/js/autocomplete.js"></script>
+<script type="text/javascript" src="/js/layouts_6_and_7.js"></script>
+
+<script>
+    $('.banner-carousel').owlCarousel({
+        items: 1,
+        loop: true,
+        nav: false,
+        dots: false,
+        autoplay: true,
+		 animateOut: 'fadeOut',
+		 animateIn: 'fadeIn'
+    });
+</script>
+
+<script>
+    $('.open-menu').on('click', function () {
+        $('.navbar-collapse').css('right', 0);
+    });
+    $('.close-menu').on('click', function () {
+        $('.navbar-collapse').css('right', '-330px');
+    });
+</script>
+
+		
+		<script type="text/javascript">
+
+            $(document).ready(function() {
+
+                //menu init								
+								$(function () {
+							    var iOS = /(iPad|iPhone|iPod)/g.test( navigator.userAgent );
+							    if( ! iOS) {
+							        $( '#nav li:has(ul)' ).attr('aria-haspopup','true').doubleTapToGo();
+							    }else{							    	
+							    	$( '#nav li:has(ul)' ).children( '.clearfix' ).css( "display", "none" );
+							    }
+							  });
+		
+					});
+			
+   </script>
+   
+		<div id="ALBlankDIV"></div>
+        
+        <!-- analytics removed in preview -->
+        
+        <style id="wc-mobile-fixes" type="text/css">@media (max-width:1199px){
+body #menu2 .nav-item.dropdown a + span.dropdown-toggle.mobile{background:transparent!important}
+body #menu2 .navbar-collapse.show{width:100%!important}
+}
+@media (max-width:600px){
+body .calendly-badge-widget{right:auto!important;left:10px!important;bottom:10px!important;transform:scale(.8);transform-origin:bottom left}
+}
+</style>
+        
+        
+        
+    <script type='text/javascript' src='/Includes/js/global.js'></script>
+<noscript><div style="display:inline;"><img height="1" width="1" style="border-style:none;" alt="" src="//googleads.g.doubleclick.net/pagead/viewthroughconversion/1006084198/?value=0&amp;guid=ON&amp;script=0"/></div></noscript><!-- CODE FOR ImageModal --><div id="property-container" style="display:none;"></div><style type="text/css">	#property-container{	width:650px;	height:587px;	border:none;	-webkit-border-radius:4px;	-moz-border-radius:4px;	border-radius:4px;	overflow:hidden	}	.modalLoadImages img{width:100%;height:100%;max-width:650px;height:433px;}	.modalLoadImagesDiv {padding:10px;position:relative;}	.modalLoadSmallInfo {padding:10px;}	.modalLoadActionContent {padding:10px;}	.modalLoadSmallInfo {border-top:1px solid #e5e5e5;}	.modalLoadSmallInfo span{margin-right:15px;font-size:15px;font-weight:bold;}	.modalLoadSmallInfo .right {float:right;}	.modalLoadSmallInfo:after {clear:both;}	.modalLoadAction {background-color:#e5e5e5;border-top:1px solid #CECECE;}	.modalLoadActionContent {padding-top:36px;padding-bottom:36px;}	.modalLoadActionContent .price{font-size:22px;font-weight:bold;}	.modalLoadActionContent .right {float:right;}	.modalLoadActionContent:after {clear:both;}	.modalLoadActionContent .btn {width:100px;}	.PhotoBlock {position:absolute;top:2px;right:2px;bottom:90px;left:2px;z-index:50;}	@media only screen and (max-width:767px){		#property-container{			width:300px;			}	} @media only screen and (max-width: 40.063em) { 	 #property-container{ 		min-height: 400px; 		height: auto; 	 }   .modalLoadImages img{ 			width:100%; 			height: auto;			 		} 	.modalLoadSmallInfo .right {     float: none;     display: block;     margin: 10px 0px 10px 0px; 	} }  </style><script type="text/javascript">
+	function generateRand(){ var randNumber = 1 + Math.floor(Math.random() * 6); return randNumber;}
+	$(document).ready(function() {
+	$('.modalLoad').on('click', function(e) {
+      	$('#property-container').empty();
+      	$('#property-container').html('Loading...');
+				var tmpNum = generateRand(); 
+				$('#property-container').load("/images/ThemeSpecific/Responsive/modalLoad.asp?RandNum="+tmpNum+"&MLS="+$(this).attr('rel')+"&Municipality="+escape($(this).attr('title')));
+     	$.fancybox.open({
+	        minWidth    : 300,
+	        maxWidth    : 650, 
+	        fitToView   : true,
+	        autoSize    : true,
+  	      width       : '100%',
+	        height      : '100%',
+	        autoHeight  : true,
+	        autoWidth   : true,
+	        autoResize   : true,
+	        //autoCenter   : true,
+	        padding     : 0,
+	        margin      : 0,
+	        modal       : false,
+	        topRatio    : 0.3,
+	        href : '#property-container',
+	        onUpdate    : function(){
+	            //$.fancybox.update();
+	        },
+  				afterClose: function(){
+		      	$('#property-container').html('');
+		      	$('#property-container').empty();
+	  			}
+		 });
+		return false;
+	});
+});	//document.ready
+</script>
+<!-- END Code for ImageModal -->
+</body>
+</html>
+
